@@ -32,8 +32,8 @@ jobs:
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER }}
         run: |
-          python scripts/check_sources.py
           python scripts/fetch_and_merge.py
       - name: Save data
         run: |

@@ -23,7 +23,7 @@ class Daily(unittest.TestCase):
             return {"candidates": [{"finishReason": "STOP", "content": {
                 "parts": [{"text": json.dumps(rows)}]}}]}
 
-        with tempfile.TemporaryDirectory() as tmp, patch.object(f, "DATA", Path(tmp)), \
+        with tempfile.TemporaryDirectory() as tmp, patch.object(f, "DATA", Path(tmp)), patch.dict(f.os.environ, SEARCH_PROVIDER="google"), \
                 patch.object(f, "request_json", side_effect=api) as mock, \
                 patch.dict(f.os.environ, dict.fromkeys(
                     ["GOOGLE_API_KEY", "GOOGLE_CSE_ID", "GEMINI_API_KEY"], "mock")):

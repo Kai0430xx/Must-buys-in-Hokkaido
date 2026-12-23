@@ -1,5 +1,6 @@
 """Daily public search and recommendation aggregation. Python 3.11+, standard library."""
 import json
+from public_search import lookup
 import os
 import re
 import time
@@ -106,7 +107,7 @@ def identify(url):
     return None
 
 
-def search():
+def google_search():
     posts = {}
     for keywords in GROUPS.values():
         for keyword in keywords:
@@ -120,6 +121,32 @@ def search():
                     key = identify(url)
                     if key:
                         posts.setdefault(key, (url, row.get("title", ""), row.get("snippet", "")))
+    return list(posts.values())
+
+
+def search():
+    if os.getenv("SEARCH_PROVIDER") == "google":
+        return google_search()
+    posts = {}
+    day = datetime.now(ZoneInfo("Asia/Taipei")).toordinal()
+    for group in GROUPS.values():
+        keyword = group[day % len(group)]
+        for site in ("instagram.com", "threads.com", "threads.net"):
+            try:
+                rows = lookup(site, keyword)
+            except (URLError, TimeoutError) as exc:
+                print(f"::warning::Yahoo JP {site} {type(exc).__name__}")
+                continue
+            for link, title, snippet in rows:
+                url = link.split("?")[0].split("#")[0]
+                key = identify(url)
+                if key and len(title + snippet) > 25:
+                    posts.setdefault(key, (url, title, snippet))
+            time.sleep(2)
+    print(f"::notice::Yahoo JP {len(posts)} unique posts, "
+          f"{sum(bool(x[2]) for x in posts.values())} snippets")
+    if not posts:
+        raise RuntimeError("搜尋未找到可用貼文，保留原有資料與時間")
     return list(posts.values())
 
 
@@ -177,12 +204,16 @@ def merge(old, incoming, today):
 
 
 def main():
-    for name in ("GOOGLE_API_KEY", "GOOGLE_CSE_ID", "GEMINI_API_KEY"):
+    required = ["GEMINI_API_KEY"]
+    if os.getenv("SEARCH_PROVIDER") == "google":
+        required.extend(["GOOGLE_API_KEY", "GOOGLE_CSE_ID"])
+    for name in required:
         if not os.getenv(name):
             raise RuntimeError(f"Missing GitHub secret: {name}")
     old = json.loads((DATA / "items.json").read_text(encoding="utf-8"))
     posts = search()
     rows = list(clean(posts))
+    print(f"::notice::Accepted {len(rows)} recommendations")
     now = datetime.now(ZoneInfo("Asia/Taipei"))
     items = merge(old, rows, now.date().isoformat())
     sources = {identify(url) or url for x in items for url in x["source_links"]}
@@ -191,7 +222,7 @@ def main():
     for filename, obj in [("items", items), ("meta", meta)]:
         (DATA / f"{filename}.json").write_text(
             json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Scanned {len(posts)}, accepted {len(rows)}, cumulative unique posts {len(sources)}")
+    print(f"::notice::Scanned {len(posts)}, accepted {len(rows)}, cumulative unique posts {len(sources)}")
 
 
 if __name__ == "__main__":

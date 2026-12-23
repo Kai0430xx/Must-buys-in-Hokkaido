@@ -99,13 +99,14 @@
     "item_name": "妖精之森年輪蛋糕",
     "category": "伴手禮",
     "buy_location": "北海道",
-    "reason": "口感濕潤度滿分的年輪蛋糕，是北海道甜點控心目中的夢幻伴手禮之一。",
+    "reason": "口感柔軟細膩且層次分明，味道類似蜂蜜蛋糕，是北菓樓非常受歡迎的經典甜點。",
     "id": "cb82e22c6f2f498ba24458ae421a54a8",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DVGKoDdjd0a/"
+      "https://www.instagram.com/reel/DVGKoDdjd0a/",
+      "https://www.instagram.com/reel/DYE8FrIyhe7/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
@@ -808,15 +809,17 @@
     "item_name": "幸運小丑漢堡",
     "category": "餐廳美食",
     "buy_location": "函館市",
-    "reason": "函館在地靈魂美食，是當地極具代表性的特色餐廳。",
+    "reason": "雞肉漢堡搭配甘甜醬汁非常美味，是函館當地極具人氣的特色美食，連大泉洋都非常喜愛。",
     "id": "741cc932af6844d58d0e82a299f37fc1",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/p/DP8ydjLk-TE/"
+      "https://www.instagram.com/p/DP8ydjLk-TE/",
+      "https://www.threads.net/@ike_log/post/CuWAhBLyCov"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
-      "Instagram"
+      "Instagram",
+      "Threads"
     ],
     "last_seen": "2026-12-23"
   },
@@ -1505,6 +1508,186 @@
     "mention_count": 1,
     "platforms": [
       "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "夢不思議泡芙",
+    "category": "咖啡甜點",
+    "buy_location": "北海道北菓樓",
+    "reason": "外皮酥脆，內餡奶香十足，是北菓樓小樽本館非常熱門的必吃甜點。",
+    "id": "ae02d6b4985c47f5ad3ca807f6a70e7c",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DaFfkdTBwX1/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "ラッキーエッグバーガー",
+    "category": "餐廳美食",
+    "buy_location": "函館",
+    "reason": "函館知名在地漢堡店的招牌餐點，份量十足且口味豐富，是當地極具代表性的特色美食。",
+    "id": "e8582b719d5843e48dbd9dae204b19ba",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DcvkqH2JKd6/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "味噌拉麵",
+    "category": "餐廳美食",
+    "buy_location": "新千歲機場",
+    "reason": "白樺山莊的味噌拉麵風味濃郁，且提供水煮蛋吃到飽，是機場內非常受歡迎的熱門美食。",
+    "id": "bcc6f084283b46af886afdc3e9d59cd9",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DhIgHlKEuug/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "特上壽司午餐「寒流」",
+    "category": "餐廳美食",
+    "buy_location": "新千歲機場",
+    "reason": "壽司花ぶさ提供的特上壽司套餐，包含大牡丹蝦等新鮮海鮮，適合在抵達機場後享用。",
+    "id": "2c69357fb6a44bd8b3475b7ac60eca36",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DgCiQPXHae2/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "蝦味味噌拉麵",
+    "category": "餐廳美食",
+    "buy_location": "新千歲機場",
+    "reason": "一幻拉麵以濃郁的蝦味湯頭聞名，是新千歲機場內非常熱門且具代表性的拉麵選擇。",
+    "id": "d37050c90b5c4c2bb4b738c0c2aac95d",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.com/@ayatravel_kita/post/DFsaWF-vRVU"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "活烏賊",
+    "category": "餐廳美食",
+    "buy_location": "函館朝市",
+    "reason": "現切的透明活烏賊口感脆甜，甚至能體驗到烏賊腳還會動的獨特新鮮感。",
+    "id": "961d50abee9a43efa950562b676f6b29",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhMknkdT9oR/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Premium 濱中產馬糞海膽鮭魚卵丼",
+    "category": "餐廳美食",
+    "buy_location": "函館朝市",
+    "reason": "世壹屋的招牌丼飯，嚴選北海道濱中產馬糞海膽搭配寶石般的鮭魚卵，口感奢華濃郁。",
+    "id": "5938cdcf028c4e32905fe52141802f79",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DKrC5EmJ5fr/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "螃蟹味噌湯",
+    "category": "餐廳美食",
+    "buy_location": "函館朝市",
+    "reason": "湯頭鮮甜且內含整整半隻螃蟹，喝起來非常滿足，是函館朝市內值得一試的暖心料理。",
+    "id": "8c142d49b8624a22bdbb5b3c46100f2b",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DW77dW-DrhH/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "手烤魷魚",
+    "category": "伴手禮",
+    "buy_location": "函館朝市",
+    "reason": "カシメ水産的名物手烤魷魚，是許多遊客前往函館朝市時必訪的特色小吃。",
+    "id": "7e358c0223c7499488bfc6232939f9a4",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@osaka_oldyang/post/DFcUKoJSAlT"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "帝王蟹",
+    "category": "餐廳美食",
+    "buy_location": "函館朝市",
+    "reason": "蟹商提供現撈現煮的帝王蟹，肉質鮮甜紮實，能體驗到最新鮮的螃蟹料理。",
+    "id": "32ef3a89ba604222a7b2348bdc930220",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@johny_sensei/post/DFxAKtKRWmz"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "北海道神宮梅酒",
+    "category": "在地酒類",
+    "buy_location": "札幌・北海道神宮",
+    "reason": "貼文特別推薦北海道神宮的梅酒，購買資訊可點開原文查看。",
+    "id": "79ec07e677974023b523fcaa60be3851",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DT7JTnogd5Y/",
+      "https://www.instagram.com/p/DY9Nvukp5zd/",
+      "https://www.instagram.com/p/Dgzdjq0mJt3/",
+      "https://www.instagram.com/p/DeVG1aEEwXi/",
+      "https://www.instagram.com/p/Ddd0creG97l/"
+    ],
+    "mention_count": 5,
+    "platforms": [
+      "Instagram"
     ],
     "last_seen": "2026-12-23"
   }

@@ -1,0 +1,28 @@
+# 北海道必買手帳
+
+純 HTML、CSS、JavaScript 與本機 SVG 插圖。訪客不用登入或輸入金鑰。公開儲存庫可使用 GitHub Pages 與標準 GitHub Actions runner 免費額度。API 帳號資格與配額由 Google 決定。
+
+> **先確認搜尋資格。** [Google Custom Search JSON API](https://developers.google.com/custom-search/v1/overview) 已停止接受新客戶，既有客戶預計須於 2027 年 1 月 1 日前遷移。若專案無法啟用此 API，仍可發布範例站、使用願望清單與手動維護 JSON。自動抓取需要有資格的專案或另行替換搜尋服務。請先確認配額，若只用免費方案請勿啟用付費用量。
+
+## 第一次發布
+
+1. 確認預設分支為 `main`。在 GitHub 儲存庫的 **Settings → Pages → Build and deployment → Source** 選 **GitHub Actions**。若首次 push 時 Pages 還沒開啟，可到 **Actions → Hokkaido Daily** 找首次 push 的執行紀錄，選 **Re-run all jobs**。push 只部署靜態檔案，不需金鑰。成功後從 Settings → Pages 取得網站網址。
+2. 在 **Settings → Secrets and variables → Actions → Secrets → New repository secret** 分別新增三筆。請勿把值貼進程式、前端、Issue 或提交紀錄。
+
+   | Repository Secret | 填入內容 |
+   | --- | --- |
+   | `GOOGLE_API_KEY` | 已啟用 Custom Search JSON API 的 [Google Cloud 專案](https://console.cloud.google.com/apis/credentials) 金鑰，建議限制只能使用此 API |
+   | `GOOGLE_CSE_ID` | [Programmable Search Engine](https://programmablesearchengine.google.com/controlpanel/all) 的 Search engine ID（cx）。搜尋範圍涵蓋 threads.net、instagram.com 與子網域 |
+   | `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) 的 Gemini API 金鑰 |
+
+3. 確認 **Settings → Actions → General** 允許工作流程及官方 Actions，分支規則允許內建 GITHUB_TOKEN 寫入 main。只有 collect 工作要求 contents: write。若受組織規則限制，請管理員確認權限。
+4. **Actions → Hokkaido Daily → Run workflow → main → Run workflow**。查看 collect 步驟輸出的掃描、採納與累計篇數，再確認 deploy 成功。若模型回傳 404，可在同一設定的 **Variables** 新增非機密變數 `GEMINI_MODEL`，填入帳號支援結構化 JSON 的模型代號（預設 `gemini-2.5-flash`）。403 請確認 API 資格、金鑰限制，429 請確認可用額度。
+5. 每日 UTC `0 1 * * *`（台灣 09:00）排程，GitHub 可能延遲。公開庫長期無活動時排程可能被停用，可從 Actions 重新啟用。排程與手動執行會提交兩份 JSON，並在同一流程部署最新 main。
+
+## 資料規則
+
+- `scripts/fetch_and_merge.py` 的 GROUPS 可擴充。目前 14 組關鍵字 × 2 網站，每次正常執行 28 次搜尋，各取近一個月最多 10 筆。手動重跑與重試也使用配額。只有公開索引的標題與摘要，無法保證涵蓋完整貼文、私人內容或已移到 threads.com 的貼文。
+- 以平台和貼文代碼去重，移除追蹤參數。每批最多 35 篇交給 Gemini，僅接受有效編號與合規欄位，連結取自搜尋結果。AI 仍可能誤判，請點推薦數核對原文。插圖為示意。
+- 首次取得有效推薦才移除六筆 `sample: true` 展示資料，示意數字不計入真實累計，範例收藏不會轉移。正式商品依 NFKC、大小寫及移除空白標點後的名稱合併，保留首次日期、ID 和歷史連結。重見同篇會更新最近日期但不增加篇數。不同語言或別名可能分開計算。
+- meta 的 total_posts 是所有正式商品引用的唯一貼文數，同一篇推薦多件只算一次。scanned_this_run 是本輪清洗前的去重篇數。日期採台灣時間。API 失敗時不提交資料。願望清單只存在目前瀏覽器，匯出包含全部收藏。
+- 本機使用 Python 3.11+，無需安裝套件。在專案根目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`，以 HTTP 開啟首頁。執行 `python3 -B -m unittest discover -s scripts` 可離線測試兩輪合併。

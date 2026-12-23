@@ -1,0 +1,94 @@
+[
+  {
+    "id": "demo-1",
+    "sample": true,
+    "item_name": "白色戀人 巧克力夾心餅乾",
+    "category": "伴手禮",
+    "buy_location": "新千歲機場、白色戀人公園",
+    "reason": "酥薄的貓舌餅乾夾著濃郁白巧克力，獨立包裝很適合分送朋友。",
+    "platforms": [
+      "Threads",
+      "Instagram"
+    ],
+    "mention_count": 28,
+    "source_links": [],
+    "first_seen": "2026-01-01",
+    "last_seen": "2026-01-12"
+  },
+  {
+    "id": "demo-2",
+    "sample": true,
+    "item_name": "Seicomart 熱廚房大飯糰",
+    "category": "超商美食",
+    "buy_location": "Seicomart 有 HOT CHEF 的門市",
+    "reason": "現做飯糰米香十足，飽滿鮭魚餡配上海苔，是自駕途中的暖心早餐。",
+    "platforms": [
+      "Threads"
+    ],
+    "mention_count": 21,
+    "source_links": [],
+    "first_seen": "2026-01-02",
+    "last_seen": "2026-01-14"
+  },
+  {
+    "id": "demo-3",
+    "sample": true,
+    "item_name": "吉伊卡哇 北海道限定吊飾",
+    "category": "IP商品/周邊",
+    "buy_location": "札幌車站、新千歲機場紀念品店",
+    "reason": "薰衣草配色充滿北海道特色，小巧好攜帶，掛在旅行包上很可愛。",
+    "platforms": [
+      "Instagram"
+    ],
+    "mention_count": 17,
+    "source_links": [],
+    "first_seen": "2026-01-03",
+    "last_seen": "2026-01-16"
+  },
+  {
+    "id": "demo-4",
+    "sample": true,
+    "item_name": "北海道馬油護手霜",
+    "category": "爆紅小物/藥妝",
+    "buy_location": "札幌狸小路藥妝店",
+    "reason": "滋潤質地適合乾冷天氣，小條包裝方便隨身攜帶，送禮自用都合適。",
+    "platforms": [
+      "Threads",
+      "Instagram"
+    ],
+    "mention_count": 12,
+    "source_links": [],
+    "first_seen": "2026-01-04",
+    "last_seen": "2026-01-18"
+  },
+  {
+    "id": "demo-5",
+    "sample": true,
+    "item_name": "小樽手工玻璃杯",
+    "category": "其他好物",
+    "buy_location": "小樽堺町通",
+    "reason": "透亮的玻璃搭配細緻氣泡紋理，每只都有不同光澤，適合當旅行紀念。",
+    "platforms": [
+      "Threads"
+    ],
+    "mention_count": 9,
+    "source_links": [],
+    "first_seen": "2026-01-05",
+    "last_seen": "2026-01-20"
+  },
+  {
+    "id": "demo-6",
+    "sample": true,
+    "item_name": "北海道牛奶布丁",
+    "category": "超商美食",
+    "buy_location": "北海道便利商店冷藏區",
+    "reason": "滑嫩布丁帶著濃濃奶香，冰涼入口甜度適中，適合散步後享用。",
+    "platforms": [
+      "Instagram"
+    ],
+    "mention_count": 6,
+    "source_links": [],
+    "first_seen": "2026-01-06",
+    "last_seen": "2026-01-22"
+  }
+]

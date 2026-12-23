@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>北海道必買手帳｜每日好物情報站</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><svg viewBox="0 0 42 38"><rect x="6" y="3" width="30" height="32" rx="4" fill="#295673"/><path d="M12 4v30M3 10h6M3 18h6M3 26h6" stroke="#fff7de" stroke-width="2"/><path d="M17 24l6-11 4 6 2-3 4 8" fill="#fff"/><path d="M27 2h6v11l-3-3-3 3" fill="#ed7258"/></svg>北國散策</strong>
+<button id="all" class="active">好物情報</button><button id="mine">♡ 我的願望清單 <b id="total">0</b></button></nav></header>
+<main>
+<section class="hero">
+<small>HOKKAIDO　/　SHOPPING GUIDE</small>
+<h1>北海道<span>必買手帳</span></h1>
+<p>每日蒐集 Threads 與 Instagram 上的爆紅好物</p>
+<div id="stats" aria-live="polite">情報載入中…</div>
+</section>
+<section class="tools">
+<div id="cats"></div>
+<div class="filters">
+<label> <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" placeholder="搜尋商品、購買地點或關鍵字…" aria-label="搜尋"></label>
+<select id="platform" aria-label="來源平台"><option value="">全部平台</option><option>Threads</option><option>Instagram</option></select>
+<select id="sort" aria-label="排序"><option value="mention_count">最多篇推薦</option><option value="first_seen">最新收錄</option><option value="last_seen">最近又被提起</option></select>
+</div></section>
+<div class="heading"><h2 id="heading">好物一覽</h2><span id="hits"></span><button hidden id="csv">↓ 匯出 CSV</button><small id="demo"></small></div>
+<section id="cards"></section>
+<footer>北國散策　·　HOKKAIDO</footer>
+</main>
+<script src="app.js"></script>
+</html>

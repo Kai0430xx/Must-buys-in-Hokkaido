@@ -1,94 +1,290 @@
 [
   {
-    "id": "demo-1",
-    "sample": true,
-    "item_name": "白色戀人 巧克力夾心餅乾",
+    "item_name": "六花亭草莓巧克力",
     "category": "伴手禮",
-    "buy_location": "新千歲機場、白色戀人公園",
-    "reason": "酥薄的貓舌餅乾夾著濃郁白巧克力，獨立包裝很適合分送朋友。",
+    "buy_location": "原文未註明",
+    "reason": "六花亭的經典商品，草莓與巧克力的完美結合，是許多人到北海道必買的熱門零食手信。",
+    "id": "af75873660ba426eb25d9da57f2813d2",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DgfJc_OmOxt/"
+    ],
+    "mention_count": 1,
     "platforms": [
-      "Threads",
       "Instagram"
     ],
-    "mention_count": 28,
-    "source_links": [],
-    "first_seen": "2026-01-01",
-    "last_seen": "2026-01-12"
+    "last_seen": "2026-12-23"
   },
   {
-    "id": "demo-2",
-    "sample": true,
-    "item_name": "Seicomart 熱廚房大飯糰",
-    "category": "超商美食",
-    "buy_location": "Seicomart 有 HOT CHEF 的門市",
-    "reason": "現做飯糰米香十足，飽滿鮭魚餡配上海苔，是自駕途中的暖心早餐。",
+    "item_name": "Sugar butter sand tree 夾心奶油千層酥",
+    "category": "伴手禮",
+    "buy_location": "7-11",
+    "reason": "口感酥脆的奶油千層酥，是超商就能買到的熱門點心，深受許多旅客喜愛並列入必買清單。",
+    "id": "ff1e94b631244b6286047070226708b8",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DC38E8APH8Z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "風美庵明太子蝦餅",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "帶有濃郁明太子風味的蝦餅，口感酥脆鹹香，是北海道旅遊時推薦購買的特色零食。",
+    "id": "afbb124e4ed34c8686fa5eee14f074d0",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DC38E8APH8Z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Royce朱古力薯片",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "鹹甜交織的獨特口感，巧克力與薯片的完美搭配，是北海道非常知名的必買零食。",
+    "id": "80941ff222ca47458d1578b10dc70fdd",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DC38E8APH8Z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Hori Corn chocolate 粟米巧克力",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "濃郁的粟米香氣搭配巧克力，口感酥脆，是北海道非常受歡迎的經典伴手禮選擇。",
+    "id": "b85370ac667d4e818d1626ecd0d9fb55",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DC38E8APH8Z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "六花亭奶油葡萄夾心餅乾",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "北海道的門面擔當，酥軟餅乾夾著帶有酒香的奶油與葡萄乾，口感豐富，吃過就難以忘懷。",
+    "id": "55a4ba2ce4e5403eac5005ff31670fe9",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DVGKoDdjd0a/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "妖精之森年輪蛋糕",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "口感濕潤度滿分的年輪蛋糕，是北海道甜點控心目中的夢幻伴手禮之一。",
+    "id": "cb82e22c6f2f498ba24458ae421a54a8",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DVGKoDdjd0a/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "明治CHELSEA巧喜糖",
+    "category": "伴手禮",
+    "buy_location": "北海道",
+    "reason": "以地區限定方式復活，推出口感升級的生食感特別版，是巧喜糖粉絲不可錯過的限定商品。",
+    "id": "a4c3cce690d140c3a07348cf2c342e10",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.com/@yh_gyomu/post/DEKQExxTPIo"
+    ],
+    "mention_count": 1,
     "platforms": [
       "Threads"
     ],
-    "mention_count": 21,
-    "source_links": [],
-    "first_seen": "2026-01-02",
-    "last_seen": "2026-01-14"
+    "last_seen": "2026-12-23"
   },
   {
-    "id": "demo-3",
-    "sample": true,
-    "item_name": "吉伊卡哇 北海道限定吊飾",
-    "category": "IP商品/周邊",
-    "buy_location": "札幌車站、新千歲機場紀念品店",
-    "reason": "薰衣草配色充滿北海道特色，小巧好攜帶，掛在旅行包上很可愛。",
+    "item_name": "北海道十勝卡門貝爾起司仙貝捲",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "使用北海道十勝產起司製作，口感濃郁酥脆，適合作為新年備貨的美味點心。",
+    "id": "b403b77f6e264f0f95f031ba91623693",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@yh_jp_gyomu/post/DFXqgHbSyEF"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "CACAOCAT巧克力",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "口味選擇多樣，味道與質感細緻，被評價比知名品牌更細膩，是值得推薦的巧克力選擇。",
+    "id": "4d23950cec284640bf32e819134fbc36",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@cylclaire/post/DGDtQxphzaE"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "50%增量鮮奶油蛋糕捲",
+    "category": "超商美食",
+    "buy_location": "LAWSON",
+    "reason": "LAWSON經典人氣甜點，鮮奶油份量十足，味道非常值得推薦。",
+    "id": "20bcfda84ecb471eb99150564cc363f9",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgXMDZKzux1/"
+    ],
+    "mention_count": 1,
     "platforms": [
       "Instagram"
     ],
-    "mention_count": 17,
-    "source_links": [],
-    "first_seen": "2026-01-03",
-    "last_seen": "2026-01-16"
+    "last_seen": "2026-12-23"
   },
   {
-    "id": "demo-4",
-    "sample": true,
-    "item_name": "北海道馬油護手霜",
+    "item_name": "發熱絲襪",
     "category": "爆紅小物/藥妝",
-    "buy_location": "札幌狸小路藥妝店",
-    "reason": "滋潤質地適合乾冷天氣，小條包裝方便隨身攜帶，送禮自用都合適。",
-    "platforms": [
-      "Threads",
-      "Instagram"
+    "buy_location": "LAWSON",
+    "reason": "冬天必買好物，110丹厚度適中且顯瘦，吸濕發熱技術保暖度極佳。",
+    "id": "0ed22c50c5014bb0aac49787492b2aeb",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@nanaciaociao/post/DEIIBTyyXKy"
     ],
-    "mention_count": 12,
-    "source_links": [],
-    "first_seen": "2026-01-04",
-    "last_seen": "2026-01-18"
-  },
-  {
-    "id": "demo-5",
-    "sample": true,
-    "item_name": "小樽手工玻璃杯",
-    "category": "其他好物",
-    "buy_location": "小樽堺町通",
-    "reason": "透亮的玻璃搭配細緻氣泡紋理，每只都有不同光澤，適合當旅行紀念。",
+    "mention_count": 1,
     "platforms": [
       "Threads"
     ],
-    "mention_count": 9,
-    "source_links": [],
-    "first_seen": "2026-01-05",
-    "last_seen": "2026-01-20"
+    "last_seen": "2026-12-23"
   },
   {
-    "id": "demo-6",
-    "sample": true,
-    "item_name": "北海道牛奶布丁",
-    "category": "超商美食",
-    "buy_location": "北海道便利商店冷藏區",
-    "reason": "滑嫩布丁帶著濃濃奶香，冰涼入口甜度適中，適合散步後享用。",
+    "item_name": "三方六的小割奶油蘇格蘭口味",
+    "category": "伴手禮",
+    "buy_location": "北海道どさんこプラザ",
+    "reason": "北海道冬季限定的人氣商品，口感豐富，是當地非常受歡迎的甜點選擇。",
+    "id": "0d68b9c094b6474ebd79f10c6b5c3ad0",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/Df9SKkUEwV5/"
+    ],
+    "mention_count": 1,
     "platforms": [
       "Instagram"
     ],
-    "mention_count": 6,
-    "source_links": [],
-    "first_seen": "2026-01-06",
-    "last_seen": "2026-01-22"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "三方六巧克力口味",
+    "category": "伴手禮",
+    "buy_location": "北海道どさんこプラザ",
+    "reason": "北海道冬季限定的人氣商品，巧克力風味濃郁，深受消費者喜愛。",
+    "id": "babb6c2a84484c109090e409a7bc9171",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/Df9SKkUEwV5/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "SNOWS 雪之夾心餅乾",
+    "category": "伴手禮",
+    "buy_location": "ANA FESTA、JAL PLAZA",
+    "reason": "北海道冬季限定甜點，使用直營牧場牛奶，酥脆餅乾搭配滑順內餡。",
+    "id": "6be3e6653b274ae2b68bece25f5a09f3",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DggQoDRH0YY/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "生Northman 巧克力口味",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "北海道銘菓冬季限定口味，濕潤派皮包裹巧克力生奶油，口感層次豐富。",
+    "id": "594574390f3149a1aaddcae968a637fd",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DgxKr1Jn7hj/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "SNOWS 雪之球 黑",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "北海道冬季限定甜點，添加冬季放牧牛奶製成的生巧克力球，風味濃郁。",
+    "id": "9a4b8e275622454999a1ed182e8b9bc3",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgbHFHJCubD/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "SNOWS 橡實帽 (どんぐりぼうし)",
+    "category": "伴手禮",
+    "buy_location": "原文未註明",
+    "reason": "來自北海道的冬季限定品牌SNOWS推出的甜點，口感美味，非常值得推薦嘗試。",
+    "id": "53703317d8484e88ab56e25861bf5d09",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@min_food_kasugai/post/DF8DMt3zrbz"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
   }
 ]

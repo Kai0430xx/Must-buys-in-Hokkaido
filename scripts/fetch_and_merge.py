@@ -49,10 +49,23 @@ def request_json(url, body=None):
             error = f"HTTP {exc.code}"
             # Never log the raw response or URL, which may contain credentials.
             try:
-                message = json.load(exc)["error"]["message"].lower()
+                info = json.load(exc)["error"]
+                reasons = [entry.get("reason", "") for field in ("details", "errors")
+                           for entry in info.get(field, [])]
+                message = " ".join([info["message"], *reasons]).lower()
             except (ValueError, KeyError, TypeError, AttributeError):
                 message = ""
             hints = [
+                ("api_key_service_blocked", "金鑰的 API 限制不允許此服務"),
+                ("api_key_http_referrer_blocked", "金鑰限制了網站來源，無法從 Actions 呼叫"),
+                ("api_key_ip_address_blocked", "金鑰的 IP 限制阻擋了 Actions"),
+                ("service_disabled", "專案未啟用此 API"),
+                ("dailylimitexceeded", "已達每日配額"),
+                ("ratelimitexceeded", "已達速率限制"),
+                ("referer", "請檢查金鑰的網站來源限制"),
+                ("are blocked", "此 API 請求被封鎖，請檢查金鑰限制"),
+                ("not authorized", "專案未獲授權"),
+                ("no access", "專案無存取權"),
                 ("does not have the access", "專案未取得 Custom Search JSON API 使用資格"),
                 ("does not have access", "專案沒有 API 存取權"),
                 ("api key not valid", "API 金鑰無效"),
@@ -65,6 +78,9 @@ def request_json(url, body=None):
                 if token in message:
                     error += " " + hint
                     break
+            else:
+                if "forbidden" in message:
+                    error += " forbidden"
             if exc.code != 429 and exc.code < 500:
                 break
         except (URLError, TimeoutError, ValueError):

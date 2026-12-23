@@ -47,6 +47,24 @@ def request_json(url, body=None):
                 return json.load(response)
         except HTTPError as exc:
             error = f"HTTP {exc.code}"
+            # Never log the raw response or URL, which may contain credentials.
+            try:
+                message = json.load(exc)["error"]["message"].lower()
+            except (ValueError, KeyError, TypeError, AttributeError):
+                message = ""
+            hints = [
+                ("does not have the access", "專案未取得 Custom Search JSON API 使用資格"),
+                ("does not have access", "專案沒有 API 存取權"),
+                ("api key not valid", "API 金鑰無效"),
+                ("has not been used", "請確認專案已啟用此 API"),
+                ("invalid argument", "請核對搜尋引擎 ID 或 API 參數"),
+                ("quota", "請檢查 API 配額"),
+                ("not found", "請檢查 API 版本和 Gemini 模型是否仍可用"),
+            ]
+            for token, hint in hints:
+                if token in message:
+                    error += " " + hint
+                    break
             if exc.code != 429 and exc.code < 500:
                 break
         except (URLError, TimeoutError, ValueError):
@@ -145,7 +163,7 @@ def merge(old, incoming, today):
 def main():
     for name in ("GOOGLE_API_KEY", "GOOGLE_CSE_ID", "GEMINI_API_KEY"):
         if not os.getenv(name):
-            raise SystemExit(f"Missing GitHub secret: {name}")
+            raise RuntimeError(f"Missing GitHub secret: {name}")
     old = json.loads((DATA / "items.json").read_text(encoding="utf-8"))
     posts = search()
     rows = list(clean(posts))
@@ -161,4 +179,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except RuntimeError as exc:
+        print(f"::error title=抓取失敗::{exc}")
+        raise SystemExit(1) from None

@@ -9,7 +9,8 @@ import fetch_and_merge as f
 
 class Daily(unittest.TestCase):
     def test_two_runs(self):
-        old = json.loads((f.DATA / "items.json").read_text())
+        old = [dict(sample=True, item_name="北海道 夾心餅乾", category="伴手禮",
+                    reason="酥薄的餅乾搭配濃郁巧克力，獨立包裝適合分送朋友。", buy_location="札幌")]
         product = {k: old[0][k] for k in f.FIELDS}
         links = ["https://www.threads.net/@a/post/X?ref=1",
                  "https://threads.com/@a/post/X", "https://instagram.com/p/Y/"]

@@ -19,14 +19,74 @@ function add(parent, tag, text, cls='') {
     render();
   };
 });
+let previews = {}, brands = {};
+function gallery(box,item,ix){
+  const fallback = 'assets/'+({'demo-1':0,'demo-2':1,'demo-3':2,'demo-6':4}[item.id] ?? [0,1,3,2,3][ix])+'.svg';
+  const slides = [];
+  for(const source of item.source_links){
+    if(!/^https:\/\/(www\.)?(instagram\.com|threads\.(net|com))\//.test(source)) continue;
+    for(const url of previews[source] || []){
+      if(/^https:\/\/[a-z0-9.-]+\.(cdninstagram\.com|fbcdn\.net)\//i.test(url) &&
+         !slides.some(s=>s.url===url)) slides.push({url,source,label:'貼文預覽'});
+    }
+  }
+  const brand=brands[item.id] || brands[item.item_name];
+  if(brand && /^https:\/\//.test(brand.source) && /^https:\/\//.test(brand.url))
+    slides.push({...brand,label:'品牌圖片'});
+  const link=add(box,'a','','photo');
+  link.draggable=false;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  const caption=add(link,'span','');
+  const prev=add(box,'button','‹','arrow prev');
+  const next=add(box,'button','›','arrow next');
+  prev.setAttribute('aria-label','上一張');
+  next.setAttribute('aria-label','下一張');
+  let i=0, start, dragged=false;
+  function show(step){
+    i=slides.length?(i+step+slides.length)%slides.length:0;
+    const slide=slides[i];
+    prev.hidden=next.hidden=slides.length<2;
+    link.querySelector('img')?.remove();
+    const img=add(link,'img','');
+    img.loading='lazy';
+    img.referrerPolicy='no-referrer';
+    img.draggable=false;
+    img.alt=slide?item.item_name+' '+slide.label:'';
+    link.classList.toggle('real',!!slide);
+    if(slide){
+      link.href=slide.source;
+      caption.textContent=slide.label+' ↗'+(slides.length>1?'　'+(i+1)+' / '+slides.length:'');
+      img.onerror=()=>{
+        if(!link.contains(img)) return;
+        slides.splice(i,1);
+        show(0);
+      };
+      img.onload=()=>{if(img.naturalWidth<160 || img.naturalHeight<160) img.onerror();};
+    } else {
+      link.removeAttribute('href');
+      caption.textContent='示意圖';
+    }
+    img.src=slide?.url || fallback;
+  }
+  prev.onclick=()=>show(-1);
+  next.onclick=()=>show(1);
+  link.onpointerdown=e=>{start=e.clientX;dragged=false;link.setPointerCapture(e.pointerId);};
+  link.onpointerup=e=>{
+    if(slides.length>1 && Math.abs(e.clientX-start)>40){
+      dragged=true;
+      show(e.clientX<start?1:-1);
+    }
+  };
+  link.onclick=e=>{if(dragged){e.preventDefault();dragged=false;}};
+  show(0);
+}
 function card(item) {
   const a = add($('cards'),'article','');
   const box = add(a,'div','','art');
   const ix = categories.indexOf(item.category);
   box.style.background = colors[ix];
-  const img = add(box,'img','');
-  img.alt = '';
-  img.src = 'assets/'+({'demo-1':0,'demo-2':1,'demo-3':2,'demo-6':4}[item.id] ?? ([0,1,3,2,3][ix]))+'.svg';
+  gallery(box,item,ix);
   add(box,'span',item.category,'badge');
   const heart = add(box,'button','','heart');
   function mark(){
@@ -109,7 +169,8 @@ async function load(name){
   if(!res.ok) throw Error(res.status);
   return res.json();
 }
-Promise.all([load('items'),load('meta')]).then(([data,meta])=>{
+Promise.all([load('items'),load('meta'),load('previews').catch(()=>({})),load('brands').catch(()=>({}))]).then(([data,meta,photos,catalog])=>{
+  previews=photos; brands=catalog;
   items=data;
   const stats=$('stats');
   stats.replaceChildren();

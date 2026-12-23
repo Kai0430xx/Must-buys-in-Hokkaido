@@ -63,7 +63,7 @@ def main():
     refreshed = 0
     for link in (links[start:] + links[:start])[:100]:
         try:
-            photos = collect(link)
+            photos = collect(link.replace("threads.net/", "threads.com/"))
             if photos:
                 result[link] = photos
                 refreshed += 1

@@ -48,3 +48,12 @@ footer{text-align:center;padding:40px}button:hover,summary:hover{filter:brightne
 .hero{padding:18px 14px 115px;background-size:auto 126px;margin:15px 0}.hero p{font-size:13px}.hero small{font-size:10px}h1{font-size:clamp(26px,8vw,38px)}
 #stats{margin-top:10px;font-size:12px;gap:6px}#stats b{font-size:14px}#stats span+span{padding-left:5px}
 .tools{padding:12px}#cats{gap:6px}#cats button{font-size:13px;padding:6px 9px}.filters{flex-wrap:wrap;gap:8px}label{flex-basis:100%}select{width:calc(50% - 4px);font-size:14px}.heading{gap:6px}#demo{font-size:11px}#cards{grid-template-columns:1fr}nav b{padding:0 4px}}
+.art{position:relative;display:block;height:auto;aspect-ratio:4/3;overflow:hidden}
+.photo{display:grid;place-items:center;width:100%;height:100%;padding:0;touch-action:pan-y pinch-zoom;user-select:none}
+.photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;padding:8%}
+.photo.real img{padding:0;object-fit:cover}
+.photo span,.arrow{position:absolute;z-index:1;color:white;background:#183042bf}
+.photo span{bottom:12px;right:12px;font-size:12px;padding:3px 10px;border-radius:16px}
+.photo:not(.real) span{background:#ffffffbc;color:#53697b}
+.arrow{top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;font:27px/1 sans-serif}
+.prev{left:10px}.next{right:10px}.heart,.badge{z-index:2}.badge{pointer-events:none}

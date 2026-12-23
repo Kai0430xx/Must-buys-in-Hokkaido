@@ -52,6 +52,8 @@ jobs:
         run: |
           python scripts/fetch_and_merge.py
       - name: Refresh public previews
+        env:
+          NEW_ONLY: ${{ inputs.local_only && !inputs.photos_only }}
         run: python scripts/previews.py
       - name: Save data
         run: |

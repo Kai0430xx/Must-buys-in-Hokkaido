@@ -1,4 +1,5 @@
 """Collect only public post preview URLs, never a copy of the photo."""
+import os
 import json
 import re
 import time
@@ -74,6 +75,8 @@ def main():
     path = DATA / "previews.json"
     old = json.loads(path.read_text()) if path.exists() else {}
     result = {k: old[k] for k in links if k in old}
+    if os.getenv("NEW_ONLY") == "true":
+        links = [link for link in links if link not in result]
     start = (int(time.time() // 86400) * 100) % max(1, len(links))
     refreshed = 0
     for link in (links[start:] + links[:start])[:100]:

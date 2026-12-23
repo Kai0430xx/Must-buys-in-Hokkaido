@@ -131,17 +131,17 @@ def daily_keyword(group):
 def google_search():
     posts = {}
     for group in GROUPS.values():
-        for keyword in [daily_keyword(group)]:
-            for site in ("threads.net", "instagram.com"):
-                query = urlencode(dict(key=os.environ["GOOGLE_API_KEY"],
-                                       cx=os.environ["GOOGLE_CSE_ID"],
-                                       q=f"site:{site} {keyword}", num=10, dateRestrict="m1"))
-                result = request_json("https://www.googleapis.com/customsearch/v1?" + query)
-                for row in result.get("items", []):
-                    url = row["link"].split("?")[0].split("#")[0]
-                    key = identify(url)
-                    if key:
-                        posts.setdefault(key, (url, row.get("title", ""), row.get("snippet", "")))
+        keyword = daily_keyword(group)
+        for site in ("threads.net", "instagram.com"):
+            query = urlencode(dict(key=os.environ["GOOGLE_API_KEY"],
+                                   cx=os.environ["GOOGLE_CSE_ID"],
+                                   q=f"site:{site} {keyword}", num=10, dateRestrict="m1"))
+            result = request_json("https://www.googleapis.com/customsearch/v1?" + query)
+            for row in result.get("items", []):
+                url = row["link"].split("?")[0].split("#")[0]
+                key = identify(url)
+                if key:
+                    posts.setdefault(key, (url, row.get("title", ""), row.get("snippet", "")))
     return list(posts.values())
 
 
@@ -198,8 +198,16 @@ def clean(posts):
                 print("Skipped invalid recommendation")
 
 
+ALIASES = {
+    "手稻滑雪場": "札幌手稻滑雪場",
+    "札幌地下鐵專用1日乘車券": "札幌市營地下鐵一日乘車券",
+    "lawson發熱絲襪": "發熱絲襪",
+}
+
+
 def normalize(name):
-    return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", name).casefold())
+    key = re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", name).casefold())
+    return ALIASES.get(key, key)
 
 
 def merge(old, incoming, today):

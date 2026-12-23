@@ -189,7 +189,10 @@
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "092e8d4827434925b27bd67a87423286"
+    ]
   },
   {
     "item_name": "三方六的小割奶油蘇格蘭口味",
@@ -1106,20 +1109,25 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "手稻滑雪場",
+    "item_name": "札幌手稻滑雪場",
     "category": "活動體驗",
     "buy_location": "札幌近郊",
     "reason": "位於札幌近郊的滑雪場，適合初學者與滑雪愛好者，是北海道推薦的滑雪地點之一。",
     "id": "c64f36f65a034a21b16122abd45c682c",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.threads.net/@nata_foodie/post/DClDQdRzz_i"
+      "https://www.threads.net/@nata_foodie/post/DClDQdRzz_i",
+      "https://www.instagram.com/p/DhQIVc7EqTn/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
+      "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "5e335599ab1c42e687e139096253661e"
+    ]
   },
   {
     "item_name": "北菓樓小樽本館",
@@ -1474,22 +1482,6 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "札幌手稻滑雪場",
-    "category": "活動體驗",
-    "buy_location": "札幌市",
-    "reason": "交通便利，天氣好時可看見海，雪道適合初學者。",
-    "id": "5e335599ab1c42e687e139096253661e",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/DhQIVc7EqTn/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
     "item_name": "札幌市電一日券",
     "category": "交通行程",
     "buy_location": "札幌市",
@@ -1525,35 +1517,23 @@
     "item_name": "札幌市營地下鐵一日乘車券",
     "category": "交通行程",
     "buy_location": "札幌市",
-    "reason": "購買當日可無限次搭乘札幌市營地下鐵三條路線。",
+    "reason": "適用札幌地下鐵全線，搭乘多次即可回本，是市區旅遊省錢的交通選擇。",
     "id": "1a93ee11a6c243278f25afef4c6e9c7c",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/p/DeWt1MmiCm7/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "札幌地下鐵專用1日乘車券",
-    "category": "交通行程",
-    "buy_location": "札幌",
-    "reason": "適用札幌地下鐵全線，搭乘多次即可回本，是市區旅遊省錢的交通選擇。",
-    "id": "4eaafc2287f241ddb1ac1ce314038a36",
-    "first_seen": "2026-12-23",
-    "source_links": [
+      "https://www.instagram.com/p/DeWt1MmiCm7/",
       "https://www.instagram.com/p/DhCNDFfhDNM/",
       "https://www.threads.net/@roolez553/post/DETwRDUTOEN"
     ],
-    "mention_count": 2,
+    "mention_count": 3,
     "platforms": [
       "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "4eaafc2287f241ddb1ac1ce314038a36"
+    ]
   },
   {
     "item_name": "Kamikuru Pass 上川周遊券",
@@ -2032,22 +2012,6 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "LAWSON 發熱絲襪",
-    "category": "爆紅小物/藥妝",
-    "buy_location": "北海道",
-    "reason": "冬天必買的保暖好物，110丹厚度適中，穿起來顯瘦且保暖度極佳。",
-    "id": "092e8d4827434925b27bd67a87423286",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.net/@nanaciaociao/post/DEIIBTyyXKy"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
     ],
     "last_seen": "2026-12-23"
   },

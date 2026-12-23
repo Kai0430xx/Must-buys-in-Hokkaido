@@ -13,6 +13,8 @@ function add(parent, tag, text, cls='') {
 }
 ['全部', ...categories.slice(5), ...categories.slice(0,5)].forEach((name,i) => {
   const btn = add($('cats'),'button',['▦ ','🍜 ','☕ ','🏔️ ','🏨 ','♨️ ','🎿 ','🛍️ ','🚆 ','📍 ','🍪 ','🍙 ','🧴 ','🧸 ','🎁 '][i]+name,i?'':'active');
+  btn.dataset.category=i?name:'';
+  add(btn,'span','','count');
   btn.onclick = () => {
     category = i ? name : '';
     for (const b of $('cats').children) b.classList.toggle('active', b===btn);
@@ -119,7 +121,14 @@ function card(item) {
   add(body,'h3',item.item_name);
   const tags=add(body,'div','','tags');
   item.platforms.forEach(p=>add(tags,'span',p,p));
-  add(body,'p','⚑ '+item.buy_location,'place');
+  const place=add(body,'p','⚑ '+item.buy_location,'place');
+  if(ix>=5 && ix<=11){
+    const map=add(place,'a','地圖 ↗');
+    const location=item.buy_location==='原文未註明'?'':item.buy_location;
+    map.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('北海道 '+location+' '+item.item_name);
+    map.target='_blank';
+    map.rel='noopener noreferrer';
+  }
   add(body,'p',item.reason);
   add(body,'small','首次 '+item.first_seen+'　最近 '+item.last_seen);
 }
@@ -129,6 +138,19 @@ function updateCount(){
   $('csv').disabled=!saved().length;
 }
 const normalize = s=>s.normalize('NFKC').trim().toLowerCase();
+const areas = {
+  '札幌': /札幌|すすきの|薄野|狸小路|大通公園|定山溪|定山渓|sapporo/i,
+  '小樽': /小樽|otaru/i,
+  '函館': /函館|hakodate/i,
+  '旭川': /旭川|asahikawa/i,
+  '美瑛・富良野': /美瑛|富良野|biei|furano/i,
+  '登別・洞爺湖': /登別|洞爺|noboribetsu|toya/i,
+  '千歲': /千歲|千歳|chitose/i,
+  '道東': /道東|十勝|帶廣|帯広|網走|知床|釧路|阿寒|北見|根室/
+};
+function inArea(x,area){
+  return !area || areas[area].test([x.item_name,x.buy_location,x.reason].join(' '));
+}
 function render(){
   updateCount();
   $('all').classList.toggle('active',!mine);
@@ -136,11 +158,16 @@ function render(){
   $('heading').textContent=mine?'我的願望清單':'推薦一覽';
   $('csv').hidden=!mine;
   const key=$('sort').value, platform=$('platform').value, q=normalize($('query').value);
-  const list=(mine?saved():items).filter(x=>
-    (!$('area').value || /札幌|すすきの|薄野|狸小路|大通公園|定山溪|定山渓|sapporo/i.test([x.item_name,x.buy_location,x.reason].join(' '))) &&
-    (!category||category===x.category) && (!platform||x.platforms.includes(platform)) &&
+  const matches=(mine?saved():items).filter(x=>
+    inArea(x,$('area').value) && (!platform||x.platforms.includes(platform)) &&
     normalize([x.item_name,x.category,x.reason,x.buy_location].join(' ')).includes(q)
-  ).sort((a,b)=>key==='mention_count'?b[key]-a[key] || b.first_seen.localeCompare(a.first_seen):b[key].localeCompare(a[key]));
+  );
+  for(const btn of $('cats').children){
+    const cat=btn.dataset.category;
+    btn.querySelector('.count').textContent=matches.filter(x=>!cat||cat===x.category).length;
+  }
+  const list=matches.filter(x=>!category||category===x.category)
+    .sort((a,b)=>key==='mention_count'?b[key]-a[key] || b.first_seen.localeCompare(a.first_seen):b[key].localeCompare(a[key]));
   $('hits').textContent='共 '+list.length+' 項';
   $('cards').replaceChildren();
   list.forEach(card);
@@ -173,6 +200,12 @@ async function load(name){
 Promise.all([load('items'),load('meta'),load('previews').catch(()=>({})),load('brands').catch(()=>({}))]).then(([data,meta,photos,catalog])=>{
   previews=photos; brands=catalog;
   items=data;
+  for(const item of items) for(const id of item.previous_ids || []){
+    if(wishes.delete(id)) wishes.add(item.id);
+  }
+  for(const name of Object.keys(areas).slice(1)){
+    if(items.some(x=>inArea(x,name))) add($('area'),'option',name);
+  }
   const stats=$('stats');
   stats.replaceChildren();
   add(stats,'span','◷ 最後自動更新 '+(meta.last_updated?new Date(meta.last_updated).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false,dateStyle:'short',timeStyle:'short'}):'尚未執行'));

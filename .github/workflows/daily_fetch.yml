@@ -4,6 +4,10 @@ on:
     - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
+      specialties_only:
+        description: 僅增量搜尋地方限定品、神社商品與酒類
+        type: boolean
+        default: false
       photos_only:
         description: 僅更新貼文預覽圖片
         type: boolean
@@ -38,6 +42,7 @@ jobs:
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          SPECIALTIES_ONLY: ${{ inputs.specialties_only }}
           SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER }}
         run: |
           python scripts/fetch_and_merge.py

@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id);
-const categories = ["伴手禮", "超商美食", "爆紅小物/藥妝", "IP商品/周邊", "餐廳美食", "咖啡甜點"];
+const categories = ["伴手禮", "超商美食", "爆紅小物/藥妝", "IP商品/周邊", "餐廳美食", "咖啡甜點", "在地酒類"];
 const colors = ['#e3f1f7','#ffebcf','#e0f1e8','#eee6fa','#fbe0d7'];
 const storageKey = 'hokkaido-wishes-v1';
 let items = [], category = '', mine = false, wishes = new Set();
@@ -12,7 +12,7 @@ function add(parent, tag, text, cls='') {
   return el;
 }
 ['全部', ...categories].forEach((name,i) => {
-  const btn = add($('cats'),'button',['▦ ','🍪 ','🍙 ','🧴 ','🧸 ','🍜 ','☕ '][i]+name,i?'':'active');
+  const btn = add($('cats'),'button',['▦ ','🍪 ','🍙 ','🧴 ','🧸 ','🍜 ','☕ ','🍶 '][i]+name,i?'':'active');
   btn.dataset.category=i?name:'';
   add(btn,'span','','count');
   btn.onclick = () => {
@@ -137,9 +137,9 @@ function updateCount(){
   $('total').textContent=saved().length;
   $('csv').disabled=!saved().length;
 }
-const normalize = s=>s.normalize('NFKC').trim().toLowerCase();
+const normalize = s=>s.normalize('NFKC').trim().toLowerCase().replaceAll('宫','宮').replaceAll('の','');
 const areas = {
-  '札幌': /札幌|すすきの|薄野|狸小路|大通公園|定山溪|定山渓|sapporo/i,
+  '札幌': /北海道神宮|札幌|すすきの|薄野|狸小路|大通公園|定山溪|定山渓|sapporo/i,
   '小樽': /小樽|otaru/i,
   '函館': /函館|hakodate/i,
   '旭川': /旭川|asahikawa/i,
@@ -160,7 +160,7 @@ function render(){
   const key=$('sort').value, platform=$('platform').value, q=normalize($('query').value);
   const matches=(mine?saved():items).filter(x=>
     inArea(x,$('area').value) && (!platform||x.platforms.includes(platform)) &&
-    normalize([x.item_name,x.category,x.reason,x.buy_location].join(' ')).includes(q)
+    q.split(/\s+/).every(word=>normalize([x.item_name,x.category,x.reason,x.buy_location].join(' ')).includes(word))
   );
   for(const btn of $('cats').children){
     const cat=btn.dataset.category;

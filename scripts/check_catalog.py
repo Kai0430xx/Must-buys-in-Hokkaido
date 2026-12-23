@@ -39,6 +39,8 @@ def candidates(items):
         # Reviewed brand and restaurant overview cards are distinct from individual products.
         if x in ("snows", "幸運小丑漢堡") and y.startswith(x) and y != x:
             continue
+        if x.startswith("seicomarthotchef") and y.startswith("seicomarthotchef"):
+            x, y = x.removeprefix("seicomarthotchef"), y.removeprefix("seicomarthotchef")
         if x in y or SequenceMatcher(None, x, y).ratio() >= .8:
             yield a["item_name"], b["item_name"]
 

@@ -1311,18 +1311,21 @@
     "id": "4a046d7e5618473798e6ec5942eb0f69",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/p/DcvkqH2JKd6/"
+      "https://www.instagram.com/p/DcvkqH2JKd6/",
+      "https://www.instagram.com/p/Db2dRozTe-9/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
     "last_seen": "2026-12-23",
     "previous_ids": [
-      "e8582b719d5843e48dbd9dae204b19ba"
+      "e8582b719d5843e48dbd9dae204b19ba",
+      "0c9bc6e3adac4832a185cf4cc2b868a6"
     ],
     "aliases": [
-      "ラッキーエッグバーガー"
+      "ラッキーエッグバーガー",
+      "Lucky Pierrot 幸運蛋堡"
     ]
   },
   {
@@ -1365,13 +1368,24 @@
     "id": "e7a8833d01244d58b5c3b3547ed031c2",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.threads.net/@ike_log/post/CuWAhBLyCov"
+      "https://www.threads.net/@ike_log/post/CuWAhBLyCov",
+      "https://www.instagram.com/p/Db2dRozTe-9/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
+      "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "6ceb8408068b4015adb528365fd96521"
+    ],
+    "aliases": [
+      "Lucky Pierrot 中華雞肉歐姆蛋包飯"
+    ],
+    "variants": [
+      "中華雞肉"
+    ]
   },
   {
     "item_name": "白樺山莊 味噌拉麵",
@@ -1486,20 +1500,27 @@
     ]
   },
   {
-    "item_name": "夢不思議泡芙",
+    "item_name": "北菓樓 夢不思議泡芙",
     "category": "咖啡甜點",
     "buy_location": "北海道北菓樓",
-    "reason": "外皮酥脆，內餡奶香十足，是北菓樓小樽本館非常熱門的必吃甜點。",
+    "reason": "外皮酥脆且內餡奶香十足，是北菓樓極具人氣的招牌甜點，深受許多遊客喜愛。",
     "id": "ae02d6b4985c47f5ad3ca807f6a70e7c",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DaFfkdTBwX1/"
+      "https://www.instagram.com/reel/DaFfkdTBwX1/",
+      "https://www.instagram.com/reel/DfpDOSwhHu-/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "夢不思議泡芙"
+    ],
+    "previous_ids": [
+      "b49938718a924bfd8b3871c4afd55615"
+    ]
   },
   {
     "item_name": "特上壽司午餐「寒流」",
@@ -1583,22 +1604,6 @@
     "mention_count": 1,
     "platforms": [
       "Threads"
-    ]
-  },
-  {
-    "item_name": "北菓樓 夢不思議泡芙",
-    "category": "咖啡甜點",
-    "buy_location": "北海道小樽市",
-    "reason": "外皮酥脆且內餡奶香十足，是北菓樓極具人氣的招牌甜點，深受許多遊客喜愛。",
-    "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/reel/DfpDOSwhHu-/"
-    ],
-    "id": "b49938718a924bfd8b3871c4afd55615",
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
     ]
   },
   {
@@ -1736,7 +1741,7 @@
     ]
   },
   {
-    "item_name": "Lucky Pierrot 中華雞腿堡",
+    "item_name": "幸運小丑漢堡 中華雞腿堡",
     "category": "餐廳美食",
     "buy_location": "函館",
     "reason": "函館必吃的地方特色漢堡，肉質甘甜鹹香，搭配大份量生菜，是該品牌的王道招牌商品。",
@@ -1749,42 +1754,13 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
-    ]
-  },
-  {
-    "item_name": "Lucky Pierrot 幸運蛋堡",
-    "category": "餐廳美食",
-    "buy_location": "函館",
-    "reason": "函館知名漢堡連鎖店的熱門品項，口感豐富，是當地極具代表性的美食選擇。",
-    "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/Db2dRozTe-9/"
     ],
-    "id": "0c9bc6e3adac4832a185cf4cc2b868a6",
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
+    "aliases": [
+      "Lucky Pierrot 中華雞腿堡"
     ]
   },
   {
-    "item_name": "Lucky Pierrot 中華雞肉歐姆蛋包飯",
-    "category": "餐廳美食",
-    "buy_location": "函館",
-    "reason": "除了漢堡外，該店的歐姆蛋包飯也是人氣餐點，展現了函館在地連鎖店的獨特魅力。",
-    "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/Db2dRozTe-9/"
-    ],
-    "id": "6ceb8408068b4015adb528365fd96521",
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ]
-  },
-  {
-    "item_name": "幸運小丑漢堡店 起司薯條",
+    "item_name": "幸運小丑漢堡 起司薯條",
     "category": "餐廳美食",
     "buy_location": "函館市",
     "reason": "裝在馬克杯中的特色起司薯條，是造訪幸運小丑漢堡店時不可錯過的熱門配餐選擇。",
@@ -1797,6 +1773,9 @@
     "mention_count": 1,
     "platforms": [
       "Threads"
+    ],
+    "aliases": [
+      "幸運小丑漢堡店 起司薯條"
     ]
   },
   {

@@ -297,7 +297,10 @@ SERIES = {
     "CACAOCAT 巧克力": ["CACAOCAT"],
     "SNOWS 雪之夾心餅乾": ["SNOWS 雪花夾心餅乾", "SNOWS 雪夾心餅乾（スノーサンド）",
                         "SNOWS スノーサンド", "SNOWS 雪夾心餅乾"],
-    "幸運小丑漢堡 月見幸運蛋漢堡": ["ラッキーエッグバーガー"],
+    "北菓樓 夢不思議泡芙": ["夢不思議泡芙", "北菓楼 夢不思議", "北菓楼 夢不思議泡芙"],
+    "北菓樓 泡芙": ["北菓楼 泡芙"],
+    "幸運小丑漢堡 月見幸運蛋漢堡": ["ラッキーエッグバーガー", "幸運小丑漢堡 幸運蛋堡"],
+    "幸運小丑漢堡 蛋包飯": ["幸運小丑漢堡 中華雞肉歐姆蛋包飯"],
     "札幌千秋庵 生 Northman": ["生Northman", "生ノースマン", "札幌千秋庵 生ノースマン"],
 }
 NAMES = {compact(alias): name for name, aliases in SERIES.items() for alias in [name, *aliases]}
@@ -316,9 +319,12 @@ CONTEXT = {
 
 def canonical(row):
     name = row["item_name"]
+    name = re.sub(r"^(?:lucky\s*pierrot|ラッキーピエロ|幸運小丑漢堡店)\s*", "幸運小丑漢堡 ", name, flags=re.I).strip()
     key = compact(name)
     context = compact(row["buy_location"] + row["reason"]).replace("壹", "壱").replace("歳", "歲")
     variants = list(row.get("variants", []))
+    if key == "幸運小丑漢堡中華雞肉歐姆蛋包飯":
+        variants.append("中華雞肉")
     if key in CONTEXT and CONTEXT[key][0] in context:
         if key == "札幌千秋庵northman" and "紅豆泥" in context:
             variants.append("紅豆生奶油")

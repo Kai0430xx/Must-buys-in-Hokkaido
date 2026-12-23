@@ -151,7 +151,7 @@ def search():
 
 
 def clean(posts):
-    model = os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
+    model = os.getenv("GEMINI_MODEL") or "gemini-3.1-flash-lite"
     endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     for start in range(0, len(posts), 35):
         if start:

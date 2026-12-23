@@ -41,7 +41,7 @@ class Results(HTMLParser):
             snippet = ""
             for parts in parents:
                 text = " ".join(parts).strip()
-                if len(text) > len(title) + 40 and len(text) < 950 and text.count(title) == 1:
+                if len(text) > len(title) + 40 and len(text) < 950:
                     if any(other != url and len(" ".join(label)) > 15 and parts is block
                            for other, label, blocks in self.rows for block in blocks):
                         break

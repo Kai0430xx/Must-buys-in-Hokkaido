@@ -45,3 +45,21 @@ class Daily(unittest.TestCase):
             self.assertEqual(updated["last_seen"], "2030-01-01")
             self.assertEqual(updated["first_seen"], first["first_seen"])
             self.assertEqual(updated["mention_count"], 3)
+
+
+class FreeSearch(unittest.TestCase):
+    def test_public_results(self):
+        from public_search import Results
+        page = Results()
+        page.feed('<div><h3><a href="https://www.instagram.com/p/abc/?x=1">北海道</a></h3>'
+                  '<p>' + '北海道推薦商品' * 10 + '</p></div>')
+        rows = list(page.results())
+        with patch.dict(f.os.environ, SEARCH_PROVIDER=""), patch.object(f, "lookup", return_value=rows), patch.object(f.time, "sleep"):
+            post, = f.search()
+            self.assertEqual(post[0], "https://www.instagram.com/p/abc/")
+            self.assertIn("推薦商品", post[2])
+
+    def test_empty(self):
+        with patch.dict(f.os.environ, SEARCH_PROVIDER=""), patch.object(f, "lookup", return_value=[]), patch.object(f.time, "sleep"):
+            with self.assertRaises(RuntimeError):
+                f.search()

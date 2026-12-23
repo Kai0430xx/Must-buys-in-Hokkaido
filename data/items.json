@@ -129,9 +129,9 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "北海道十勝卡門貝爾起司仙貝捲",
+    "item_name": "十勝卡門貝爾起司仙貝捲",
     "category": "伴手禮",
-    "buy_location": "原文未註明",
+    "buy_location": "北海道",
     "reason": "使用北海道十勝產起司製作，口感濃郁酥脆，適合作為新年備貨的美味點心。",
     "id": "b403b77f6e264f0f95f031ba91623693",
     "first_seen": "2026-12-23",
@@ -142,12 +142,18 @@
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "北海道十勝卡門貝爾起司仙貝捲"
+    ],
+    "previous_ids": [
+      "09e1616bab73446d87f3b1c4ddbe2709"
+    ]
   },
   {
-    "item_name": "CACAOCAT巧克力",
+    "item_name": "CACAOCAT 巧克力",
     "category": "伴手禮",
-    "buy_location": "原文未註明",
+    "buy_location": "北海道",
     "reason": "口味選擇多樣，味道與質感細緻，被評價比知名品牌更細膩，是值得推薦的巧克力選擇。",
     "id": "4d23950cec284640bf32e819134fbc36",
     "first_seen": "2026-12-23",
@@ -158,23 +164,40 @@
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "CACAOCAT巧克力",
+      "CACAOCAT"
+    ],
+    "previous_ids": [
+      "48408e1f0bbb45e1adb97a94ad5e4907"
+    ]
   },
   {
-    "item_name": "50%增量鮮奶油蛋糕捲",
+    "item_name": "LAWSON 生乳捲",
     "category": "超商美食",
     "buy_location": "LAWSON",
-    "reason": "LAWSON經典人氣甜點，鮮奶油份量十足，味道非常值得推薦。",
+    "reason": "LAWSON的經典甜點，鮮奶油香氣濃郁，口感綿密滑順，非常值得推薦。",
     "id": "20bcfda84ecb471eb99150564cc363f9",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DgXMDZKzux1/"
+      "https://www.instagram.com/reel/DgXMDZKzux1/",
+      "https://www.instagram.com/reel/DhKSKbeNQfE/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "50%增量鮮奶油蛋糕捲"
+    ],
+    "variants": [
+      "鮮奶油增量 50%"
+    ],
+    "previous_ids": [
+      "5698de5910614306aa583cfe5f61dbe1"
+    ]
   },
   {
     "item_name": "發熱絲襪",
@@ -196,7 +219,7 @@
     ]
   },
   {
-    "item_name": "三方六的小割奶油蘇格蘭口味",
+    "item_name": "三方六",
     "category": "伴手禮",
     "buy_location": "北海道どさんこプラザ",
     "reason": "北海道冬季限定的人氣商品，口感豐富，是當地非常受歡迎的甜點選擇。",
@@ -209,55 +232,73 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "三方六巧克力口味",
-    "category": "伴手禮",
-    "buy_location": "北海道どさんこプラザ",
-    "reason": "北海道冬季限定的人氣商品，巧克力風味濃郁，深受消費者喜愛。",
-    "id": "babb6c2a84484c109090e409a7bc9171",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/Df9SKkUEwV5/"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "三方六的小割奶油蘇格蘭口味",
+      "三方六巧克力口味"
     ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
+    "variants": [
+      "小割奶油蘇格蘭",
+      "巧克力"
     ],
-    "last_seen": "2026-12-23"
+    "previous_ids": [
+      "babb6c2a84484c109090e409a7bc9171"
+    ]
   },
   {
     "item_name": "SNOWS 雪之夾心餅乾",
     "category": "伴手禮",
     "buy_location": "ANA FESTA、JAL PLAZA",
-    "reason": "北海道冬季限定甜點，使用直營牧場牛奶，酥脆餅乾搭配滑順內餡。",
+    "reason": "北海道冬季限定甜點，使用直營牧場放牧牛乳製成生巧克力，口感滑順。",
     "id": "6be3e6653b274ae2b68bece25f5a09f3",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DggQoDRH0YY/"
+      "https://www.instagram.com/reel/DggQoDRH0YY/",
+      "https://www.instagram.com/p/DWyjxXRCQGV/",
+      "https://www.instagram.com/reel/Dgn_Aq7lCKd/"
     ],
-    "mention_count": 1,
+    "mention_count": 3,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "c9c8c9a197514a97b00f06c699be965c",
+      "87b9e9abd5d948e3bbb64512218bf11e"
+    ],
+    "aliases": [
+      "SNOWS 雪花夾心餅乾",
+      "SNOWS 雪夾心餅乾（スノーサンド）"
+    ]
   },
   {
-    "item_name": "生Northman 巧克力口味",
+    "item_name": "札幌千秋庵 生 Northman",
     "category": "伴手禮",
-    "buy_location": "原文未註明",
+    "buy_location": "札幌",
     "reason": "北海道銘菓冬季限定口味，濕潤派皮包裹巧克力生奶油，口感層次豐富。",
     "id": "594574390f3149a1aaddcae968a637fd",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/p/DgxKr1Jn7hj/"
+      "https://www.instagram.com/p/DgxKr1Jn7hj/",
+      "https://www.threads.com/@mappi.sapporo_mom12/post/DCGgiHgpUoG"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
-      "Instagram"
+      "Instagram",
+      "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "生Northman 巧克力口味",
+      "札幌千秋庵 Northman"
+    ],
+    "variants": [
+      "巧克力",
+      "紅豆生奶油"
+    ],
+    "previous_ids": [
+      "5a2c4965c42f486fbae55c8ff82e83cf"
+    ]
   },
   {
     "item_name": "SNOWS 雪之球 黑",
@@ -824,22 +865,6 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "札幌千秋庵 Northman",
-    "category": "伴手禮",
-    "buy_location": "札幌",
-    "reason": "經典銘菓升級版，內餡為紅豆泥與生奶油，口感美味不甜膩。",
-    "id": "5a2c4965c42f486fbae55c8ff82e83cf",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.com/@mappi.sapporo_mom12/post/DCGgiHgpUoG"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
     "item_name": "白色戀人",
     "category": "伴手禮",
     "buy_location": "北海道",
@@ -864,22 +889,6 @@
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/p/DRE4m8rEy-T/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "SNOWS 雪花夾心餅乾",
-    "category": "伴手禮",
-    "buy_location": "北海道",
-    "reason": "冬季限定的生巧克力夾心餅乾，是北海道熱門的排隊伴手禮。",
-    "id": "c9c8c9a197514a97b00f06c699be965c",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/DWyjxXRCQGV/"
     ],
     "mention_count": 1,
     "platforms": [
@@ -1016,38 +1025,6 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "十勝卡門貝爾起司仙貝捲",
-    "category": "伴手禮",
-    "buy_location": "北海道",
-    "reason": "使用十勝起司製作，口感濃郁，適合當作辦公室零食。",
-    "id": "09e1616bab73446d87f3b1c4ddbe2709",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.net/@yh_jp_gyomu/post/DFXqgHbSyEF"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "CACAOCAT",
-    "category": "伴手禮",
-    "buy_location": "北海道",
-    "reason": "多款口味選擇，味道與質感細緻，盲盒包裝充滿驚喜。",
-    "id": "48408e1f0bbb45e1adb97a94ad5e4907",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.net/@cylclaire/post/DGDtQxphzaE"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
     "item_name": "IHADA與雪肌精",
     "category": "爆紅小物/藥妝",
     "buy_location": "札幌",
@@ -1085,22 +1062,6 @@
     "buy_location": "北海道",
     "reason": "LAWSON的經典人氣炸雞球，口味經常更換，是超商必買的熱門美食。",
     "id": "6afb8b60fb354d32bb9128ed288c5378",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/reel/DhKSKbeNQfE/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "LAWSON 生乳捲",
-    "category": "超商美食",
-    "buy_location": "北海道",
-    "reason": "LAWSON的經典甜點，鮮奶油香氣濃郁，口感綿密滑順，非常值得推薦。",
-    "id": "5698de5910614306aa583cfe5f61dbe1",
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/reel/DhKSKbeNQfE/"
@@ -1152,22 +1113,6 @@
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/reel/DRPhwsmE7eS/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "SNOWS 雪夾心餅乾（スノーサンド）",
-    "category": "伴手禮",
-    "buy_location": "新千歳",
-    "reason": "北海道冬季限定甜點，使用直營牧場放牧牛乳製成生巧克力，口感滑順。",
-    "id": "87b9e9abd5d948e3bbb64512218bf11e",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/reel/Dgn_Aq7lCKd/"
     ],
     "mention_count": 1,
     "platforms": [
@@ -1320,20 +1265,27 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "極上牛乳霜淇淋",
+    "item_name": "きのとや 極上牛乳霜淇淋",
     "category": "咖啡甜點",
     "buy_location": "新千歲機場",
-    "reason": "使用北海道產素材製作，是新千歲機場內人氣第一名的甜點。",
+    "reason": "新千歲機場人氣第一的霜淇淋，口感濃郁且份量十足，是許多旅客推薦的必吃甜點。",
     "id": "6c9b29449b994dbfb6c30bb0e045cc15",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/p/DdYtAX_gYfn/"
+      "https://www.instagram.com/p/DdYtAX_gYfn/",
+      "https://www.instagram.com/reel/DgWczPiBGq0/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "aliases": [
+      "極上牛乳霜淇淋"
+    ],
+    "previous_ids": [
+      "19b27e43600c433a865732df3173582c"
+    ]
   },
   {
     "item_name": "米粿",
@@ -1355,7 +1307,7 @@
     "item_name": "幸運小丑漢堡 月見幸運蛋漢堡",
     "category": "餐廳美食",
     "buy_location": "北海道函館",
-    "reason": "幸運小丑漢堡的人氣品項，豐富的配料與紮實口感，是許多遊客推薦的必點餐點之一。",
+    "reason": "函館知名在地漢堡店的招牌餐點，份量十足且口味豐富，是當地極具代表性的特色美食。",
     "id": "4a046d7e5618473798e6ec5942eb0f69",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -1365,7 +1317,13 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "e8582b719d5843e48dbd9dae204b19ba"
+    ],
+    "aliases": [
+      "ラッキーエッグバーガー"
+    ]
   },
   {
     "item_name": "幸運小丑漢堡 炒麵",
@@ -1419,7 +1377,7 @@
     "item_name": "白樺山莊 味噌拉麵",
     "category": "餐廳美食",
     "buy_location": "新千歲機場",
-    "reason": "濃郁的味噌湯頭搭配免費供應的美味水煮蛋，是新千歲機場內非常受歡迎的拉麵選擇。",
+    "reason": "白樺山莊的味噌拉麵風味濃郁，且提供水煮蛋吃到飽，是機場內非常受歡迎的熱門美食。",
     "id": "f29276120ab547e3b9e6817f1c2590d6",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -1429,23 +1387,13 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "きのとや 極上牛乳霜淇淋",
-    "category": "咖啡甜點",
-    "buy_location": "新千歲機場",
-    "reason": "新千歲機場人氣第一的霜淇淋，口感濃郁且份量十足，是許多旅客推薦的必吃甜點。",
-    "id": "19b27e43600c433a865732df3173582c",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/reel/DgWczPiBGq0/"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "bcc6f084283b46af886afdc3e9d59cd9"
     ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
+    "aliases": [
+      "味噌拉麵"
+    ]
   },
   {
     "item_name": "一幻 蝦味味噌拉麵",
@@ -1455,13 +1403,20 @@
     "id": "830c4483c4444290ae974a1c99ade182",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.threads.com/@zhongtianmeihao/post/DFtM698z_a7"
+      "https://www.threads.com/@zhongtianmeihao/post/DFtM698z_a7",
+      "https://www.threads.com/@ayatravel_kita/post/DFsaWF-vRVU"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "d37050c90b5c4c2bb4b738c0c2aac95d"
+    ],
+    "aliases": [
+      "蝦味味噌拉麵"
+    ]
   },
   {
     "item_name": "世壱屋 濱中產馬糞海膽鮭魚卵丼",
@@ -1477,7 +1432,13 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "5938cdcf028c4e32905fe52141802f79"
+    ],
+    "aliases": [
+      "Premium 濱中產馬糞海膽鮭魚卵丼"
+    ]
   },
   {
     "item_name": "カシメ水産 手烤魷魚",
@@ -1493,7 +1454,13 @@
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "7e358c0223c7499488bfc6232939f9a4"
+    ],
+    "aliases": [
+      "手烤魷魚"
+    ]
   },
   {
     "item_name": "蟹商 帝王蟹",
@@ -1509,7 +1476,13 @@
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "32ef3a89ba604222a7b2348bdc930220"
+    ],
+    "aliases": [
+      "帝王蟹"
+    ]
   },
   {
     "item_name": "夢不思議泡芙",
@@ -1520,38 +1493,6 @@
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/reel/DaFfkdTBwX1/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "ラッキーエッグバーガー",
-    "category": "餐廳美食",
-    "buy_location": "函館",
-    "reason": "函館知名在地漢堡店的招牌餐點，份量十足且口味豐富，是當地極具代表性的特色美食。",
-    "id": "e8582b719d5843e48dbd9dae204b19ba",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/DcvkqH2JKd6/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "味噌拉麵",
-    "category": "餐廳美食",
-    "buy_location": "新千歲機場",
-    "reason": "白樺山莊的味噌拉麵風味濃郁，且提供水煮蛋吃到飽，是機場內非常受歡迎的熱門美食。",
-    "id": "bcc6f084283b46af886afdc3e9d59cd9",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/DhIgHlKEuug/"
     ],
     "mention_count": 1,
     "platforms": [
@@ -1576,22 +1517,6 @@
     "last_seen": "2026-12-23"
   },
   {
-    "item_name": "蝦味味噌拉麵",
-    "category": "餐廳美食",
-    "buy_location": "新千歲機場",
-    "reason": "一幻拉麵以濃郁的蝦味湯頭聞名，是新千歲機場內非常熱門且具代表性的拉麵選擇。",
-    "id": "d37050c90b5c4c2bb4b738c0c2aac95d",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.com/@ayatravel_kita/post/DFsaWF-vRVU"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
     "item_name": "活烏賊",
     "category": "餐廳美食",
     "buy_location": "函館朝市",
@@ -1600,22 +1525,6 @@
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/reel/DhMknkdT9oR/"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "Premium 濱中產馬糞海膽鮭魚卵丼",
-    "category": "餐廳美食",
-    "buy_location": "函館朝市",
-    "reason": "世壹屋的招牌丼飯，嚴選北海道濱中產馬糞海膽搭配寶石般的鮭魚卵，口感奢華濃郁。",
-    "id": "5938cdcf028c4e32905fe52141802f79",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.instagram.com/p/DKrC5EmJ5fr/"
     ],
     "mention_count": 1,
     "platforms": [
@@ -1636,38 +1545,6 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "手烤魷魚",
-    "category": "伴手禮",
-    "buy_location": "函館朝市",
-    "reason": "カシメ水産的名物手烤魷魚，是許多遊客前往函館朝市時必訪的特色小吃。",
-    "id": "7e358c0223c7499488bfc6232939f9a4",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.net/@osaka_oldyang/post/DFcUKoJSAlT"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
-    ],
-    "last_seen": "2026-12-23"
-  },
-  {
-    "item_name": "帝王蟹",
-    "category": "餐廳美食",
-    "buy_location": "函館朝市",
-    "reason": "蟹商提供現撈現煮的帝王蟹，肉質鮮甜紮實，能體驗到最新鮮的螃蟹料理。",
-    "id": "32ef3a89ba604222a7b2348bdc930220",
-    "first_seen": "2026-12-23",
-    "source_links": [
-      "https://www.threads.net/@johny_sensei/post/DFxAKtKRWmz"
-    ],
-    "mention_count": 1,
-    "platforms": [
-      "Threads"
     ],
     "last_seen": "2026-12-23"
   },

@@ -51,6 +51,8 @@ jobs:
           SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER }}
         run: |
           python scripts/fetch_and_merge.py
+      - name: Validate merged catalog before committing
+        run: python -B scripts/check_catalog.py
       - name: Refresh public previews
         env:
           NEW_ONLY: ${{ inputs.local_only && !inputs.photos_only }}
@@ -81,6 +83,10 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: Run regression tests and verify published data
+        run: |
+          python3 -B -m unittest discover -s scripts
+          python3 -B scripts/check_catalog.py
       - run: |
           mkdir site
           cp -r index.html style.css app.js assets data site/

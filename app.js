@@ -119,6 +119,7 @@ function card(item) {
     link.rel='noopener noreferrer';
   });
   add(body,'h3',item.item_name);
+  if(item.variants?.length) add(body,'p','口味／規格 · '+item.variants.join('、'),'variants');
   const tags=add(body,'div','','tags');
   item.platforms.forEach(p=>add(tags,'span',p,p));
   const place=add(body,'p','⚑ '+item.buy_location,'place');
@@ -160,7 +161,7 @@ function render(){
   const key=$('sort').value, platform=$('platform').value, q=normalize($('query').value);
   const matches=(mine?saved():items).filter(x=>
     inArea(x,$('area').value) && (!platform||x.platforms.includes(platform)) &&
-    q.split(/\s+/).every(word=>normalize([x.item_name,x.category,x.reason,x.buy_location].join(' ')).includes(word))
+    q.split(/\s+/).every(word=>normalize([x.item_name,x.category,x.reason,x.buy_location,...(x.aliases||[]),...(x.variants||[])].join(' ')).includes(word))
   );
   for(const btn of $('cats').children){
     const cat=btn.dataset.category;
@@ -182,8 +183,8 @@ function switchTab(value){
 }
 for(const id of ['query','sort','platform','area']) $(id).oninput=render;
 $('csv').onclick=()=>{
-  const rows=[['名稱','分類','地點或通路','推薦原因','平台','推薦篇數','原文','首次收錄','最近提起','範例'],
-    ...saved().map(x=>[x.item_name,x.category,x.buy_location,x.reason,x.platforms.join(' / '),x.mention_count,x.source_links.join(' '),x.first_seen,x.last_seen,x.sample?'是':'否'])];
+  const rows=[['名稱','分類','口味／規格','地點或通路','推薦原因','平台','推薦篇數','原文','首次收錄','最近提起','範例'],
+    ...saved().map(x=>[x.item_name,x.category,(x.variants||[]).join("、"),x.buy_location,x.reason,x.platforms.join(' / '),x.mention_count,x.source_links.join(' '),x.first_seen,x.last_seen,x.sample?'是':'否'])];
   const quote=v=>'"'+String(v).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"';
   const csv=rows.map(row=>row.map(quote).join(',')).join('\r\n');
   const a=document.createElement('a');

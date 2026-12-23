@@ -95,3 +95,34 @@ class Specialties(unittest.TestCase):
         self.assertIn("札幌", f.local_context("狸小路必吃"))
         self.assertIn("北海道伴手禮", f.local_context("白い恋人が大好き"))
         self.assertEqual(f.local_context("梅酒很好喝"), [])
+
+
+class CatalogMerge(unittest.TestCase):
+    def test_series_history_and_replay(self):
+        link = "https://www.instagram.com/p/xyz/"
+        def record(name):
+            return dict(item_name=name, category="伴手禮", buy_location="十勝", reason="美味")
+        a = dict(record("三方六的小割奶油蘇格蘭口味"), id="a", source_links=[link],
+                 first_seen="2025-01-02", last_seen="2025-01-04")
+        b = dict(a, item_name="柳月三方六巧克力口味", id="b", previous_ids=["c"],
+                 first_seen="2025-01-01", last_seen="2025-01-03")
+        item, = f.merge([a, b], [], None)
+        self.assertEqual(item["variants"], ["小割奶油蘇格蘭", "巧克力"])
+        self.assertEqual(item["previous_ids"], ["b", "c"])
+        self.assertEqual((item["first_seen"], item["last_seen"]), ("2025-01-01", "2025-01-04"))
+        self.assertEqual(item["mention_count"], 1)
+        self.assertEqual(f.merge([item], [], None), [item])
+        name = "十勝卡門貝爾起司仙貝捲"
+        rows = [(record("北海道"+name), link), (record(name), "https://instagram.com/reel/xyz/")]
+        single, = f.merge([], rows, "2025-01-02")
+        self.assertEqual(single["mention_count"], 1)
+        rows.append((record(name), "https://threads.com/@a/post/abcd"))
+        again, = f.merge([single], rows, "2025-01-05")
+        self.assertEqual(again["mention_count"], 2)
+        self.assertEqual(again["id"], single["id"])
+        self.assertEqual(again["platforms"], ["Instagram", "Threads"])
+
+    def test_distinct_products_in_one_post(self):
+        rows = [(dict(item_name=name, category="伴手禮", buy_location="機場", reason="推薦"),
+                 "https://instagram.com/p/abc/") for name in ["SNOWS 雪之球 黑", "SNOWS 雪花夾心餅乾"]]
+        self.assertEqual(len(f.merge([], rows, "2025-01-01")), 2)

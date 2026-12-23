@@ -1,0 +1,925 @@
+[
+  {
+    "item_name": "北海道神宮",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "札幌必訪景點，環境自然療癒，適合與圓山動物園安排在同一天遊玩。",
+    "id": "5083c0a9071c42e991a101f46bcd07af",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DYUXju5xEmo/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "圓山動物園",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "札幌親子旅遊必去，即使在零下低溫天氣，動物們依然充滿活力，適合親子同遊。",
+    "id": "e431f1d441db4422b8edf7491eb903cc",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DYUXju5xEmo/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "白色戀人公園",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "擁有歐洲童話般的建築風格，是札幌親子旅遊的熱門必訪景點。",
+    "id": "14fd33f38319408ca861a44862e27167",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DYUXju5xEmo/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "富田農場",
+    "category": "景點",
+    "buy_location": "富良野",
+    "reason": "以薰衣草花田聞名，擁有13個色彩繽紛的花田，是北海道夏季必去的景點。",
+    "id": "e3d54e00213347e68e0158ee4a737a0c",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DNQUgDCBhv9/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "四季彩之丘",
+    "category": "景點",
+    "buy_location": "美瑛",
+    "reason": "佔地廣闊，種植約30種花卉，包含薰衣草、向日葵等，景觀壯麗。",
+    "id": "fce939b7ceb14ae686ab20094e9a3280",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DNQUgDCBhv9/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "砂川Highway Oasis館",
+    "category": "景點",
+    "buy_location": "砂川",
+    "reason": "札幌往旭川途中必停的休息站，館內有豐富伴手禮與餐廳，二樓設有兒童遊樂設施。",
+    "id": "7adb95504fa2465c99feb283313f81fe",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/Da5CFffO-l8/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "國營瀧野鈴蘭丘陵公園",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "擁有彩虹網繩樂園、兒童谷、巨型彈跳山丘與溶岩滑梯，是親子放電的熱門景點。",
+    "id": "d5dfe3b788224f2c977fe528aac04cc8",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DaRiGjuTY17/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "登別地獄谷",
+    "category": "景點",
+    "buy_location": "登別",
+    "reason": "北海道著名的溫泉景點，適合安排行程前往感受地熱景觀。",
+    "id": "f2d33c0a2f6b4705a2d0c73af45ad32d",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DhAVzahI11y/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "旭山動物園",
+    "category": "景點",
+    "buy_location": "旭川",
+    "reason": "旭川必去景點，可以近距離觀賞超可愛的企鵝散步活動。",
+    "id": "eb09d0a5c4a14d4f8981fa27f3889d50",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DhAVzahI11y/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "ES CON FIELD HOKKAIDO (F VILLAGE)",
+    "category": "景點",
+    "buy_location": "北廣島",
+    "reason": "日本職棒火腿隊主場，佔地廣大的夢幻園區，具備完善的親子友善設施。",
+    "id": "4ca3fa55a91d4d90b4e3fe1c2cf075d5",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DH8BzaCtFkx/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "登別熊牧場",
+    "category": "景點",
+    "buy_location": "登別",
+    "reason": "距離地獄谷僅3分鐘車程，可搭纜車前往，體驗餵食棕熊與人之籠互動。",
+    "id": "b6d62f422a254ebda004f0966825538e",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/Dgh18ZOs-T_/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "星野TOMAMU度假村",
+    "category": "住宿",
+    "buy_location": "占冠村",
+    "reason": "冬季擁有絕美雪景與冰之村，並提供搭纜車吃雲朵冰淇淋的特色體驗。",
+    "id": "56b6d1d3bc594d7ea5e4db998b364002",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@susan.pho_/post/DEulDFbyCfA"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌電視塔",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "札幌市區必打卡景點，人潮較少且非常適合拍照。",
+    "id": "2c61bcaeece44ae7b67127ec7b8a8d8e",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@shier_house/post/DFsSvWOTkJo"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "美瑛神社",
+    "category": "景點",
+    "buy_location": "美瑛",
+    "reason": "美瑛旅遊必去景點，可以抽到造型可愛的御守。",
+    "id": "33983d038a524837929dd3dfea070734",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhISRLIz-qv/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "銀婚湯",
+    "category": "溫泉",
+    "buy_location": "函館",
+    "reason": "函館地區知名的溫泉旅館，適合安排4天3夜的自由行行程。",
+    "id": "32f0337411874314b741e1bc4975d6d9",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgSNIPvT2ON/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "青池",
+    "category": "景點",
+    "buy_location": "美瑛",
+    "reason": "北海道冬季經典景點，參加一日遊行程即可輕鬆收集。",
+    "id": "e61bb3823b024ecd8ee32f213a08f0e8",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhQIqrwxPZh/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "白鬚瀑布",
+    "category": "景點",
+    "buy_location": "美瑛",
+    "reason": "北海道冬季經典景點，壯觀的瀑布景觀，適合參加一日遊前往。",
+    "id": "6004dd84e6264559b490bd5481a57240",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhQIqrwxPZh/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "森林精靈露台",
+    "category": "景點",
+    "buy_location": "富良野",
+    "reason": "充滿浪漫氛圍的景點，是北海道冬季經典行程之一。",
+    "id": "21ad5f419f14461ba3102276eb7861ed",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhQIqrwxPZh/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "三井花園飯店 札幌",
+    "category": "住宿",
+    "buy_location": "札幌車站附近",
+    "reason": "位於札幌車站附近交通便利，房間寬敞且設有澡堂，非常推薦給喜歡泡湯的旅客入住。",
+    "id": "8b4e836d8d594f0d86b1d4025d77b61f",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgxKHOZM4Hs/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "藻岩山纜車",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "搭乘纜車登上山頂，可以欣賞到札幌最迷人的百萬夜景，是市區必去的觀光景點。",
+    "id": "8eee5e11d45344328adde91c0f25c6af",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DTaOz-HE41z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "定山溪溫泉",
+    "category": "溫泉",
+    "buy_location": "札幌近郊",
+    "reason": "適合安排近郊小旅行，在定山溪可以享受泡溫泉的樂趣，並欣賞北海道美麗的雪景。",
+    "id": "22b02d60e4df4c11bce5de14e50875ce",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DTaOz-HE41z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "諏訪神社",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "擁有超美的花手水，是札幌市區內非常值得造訪的觀光景點。",
+    "id": "56b81fb4f08145a5a174cd72f27f0862",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DTaOz-HE41z/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "洞爺湖遊覽船",
+    "category": "活動體驗",
+    "buy_location": "洞爺湖",
+    "reason": "搭乘遊覽船欣賞湖光山色，近距離感受中島群，夏季可登島散步，冬季則能欣賞雪白山景。",
+    "id": "1bd875e899b6482389636c2b13c7ee0c",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DhGB7v4mF_0/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "北海道大學",
+    "category": "景點",
+    "buy_location": "札幌",
+    "reason": "秋天必訪的絕美景點，特別推薦漫步在校園內的銀杏並木，感受成排銀杏樹的魅力。",
+    "id": "ddd31b57e587473e86267615b5c4c814",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@bubu_japan/post/DAng-LJvDEe"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌手稻滑雪場",
+    "category": "活動體驗",
+    "buy_location": "札幌近郊",
+    "reason": "位於札幌近郊的滑雪場，適合初學者與滑雪愛好者，是北海道推薦的滑雪地點之一。",
+    "id": "c64f36f65a034a21b16122abd45c682c",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@nata_foodie/post/DClDQdRzz_i",
+      "https://www.instagram.com/p/DhQIVc7EqTn/"
+    ],
+    "mention_count": 2,
+    "platforms": [
+      "Instagram",
+      "Threads"
+    ],
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "5e335599ab1c42e687e139096253661e"
+    ]
+  },
+  {
+    "item_name": "小樽MIFFY PORT TOWN",
+    "category": "逛街購物",
+    "buy_location": "小樽",
+    "reason": "以小樽海港風格為主題的複合式商店，適合喜愛米飛兔的旅客前往參觀選購。",
+    "id": "498dd4a621014273aef9dd91c3d96d77",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DhK7L2kmAw_/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "索拉利亞西鐵飯店札幌",
+    "category": "住宿",
+    "buy_location": "札幌",
+    "reason": "房間寬敞舒適，可欣賞赤煉瓦廳舍的絕景，且觀光景點與美食皆在步行範圍內。",
+    "id": "93d01d25738a4c0593b779f9e7d3cd47",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DWv0u5IAc7p/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "飯店邁斯泰プレミア札幌公園",
+    "category": "住宿",
+    "buy_location": "札幌",
+    "reason": "飯店內設有天然溫泉，且早餐提供三種會場選擇，是能享受療癒時光的優質住宿。",
+    "id": "f050b2dca9dc4e64b397a3f11bb61bd4",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhAsl_-xscO/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "UNWIND HOTEL & BAR 札幌",
+    "category": "住宿",
+    "buy_location": "札幌",
+    "reason": "適合在札幌進行「飯店度假（ホカンス）」的推薦住宿，氛圍極佳。",
+    "id": "fb0e3d36f0a248a8b90bff354de99983",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/CqAUpXkJvDx/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "京王廣場飯店札幌",
+    "category": "住宿",
+    "buy_location": "札幌",
+    "reason": "以高品質的北海道在地美食早餐聞名，是重視早餐品質的旅客首選城市飯店。",
+    "id": "d09173a76995447bbf71dd06f6a18825",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DgekSWthDxW/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "JR東日本飯店 Mets Premier 札幌",
+    "category": "住宿",
+    "buy_location": "札幌",
+    "reason": "距離JR札幌站北口步行僅2分鐘，每間房浴室皆有獨立洗身區，交通與設施極為便利。",
+    "id": "54be6410f7974bbbb7f4ab22564499c4",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@bravotwjp/post/DEOpAuxTKMj"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "定山溪萬世閣酒店",
+    "category": "溫泉",
+    "buy_location": "札幌市定山溪",
+    "reason": "泡湯空間乾淨，適合安排一日遊體驗泡湯與欣賞山景。",
+    "id": "ae9f7c43062143d29f5d292c74ff5d9d",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DdBqCjbTNmj/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "四季潺潺流水二見足湯",
+    "category": "景點",
+    "buy_location": "札幌市定山溪",
+    "reason": "位於溫泉街中心，可免費使用並一邊欣賞溪流風景。",
+    "id": "8a8ed4b36a82468aa7d28fc92938820e",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/Da41gRGx_36/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "CHALET IVY 定山溪",
+    "category": "住宿",
+    "buy_location": "札幌市定山溪",
+    "reason": "頂級溫泉隱宿，客房精緻且每間皆有私人觀景溫泉浴池。",
+    "id": "c2f7bb07d2dd4443bb439ebf8aa9f086",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DX0cYVVxBOZ/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "定山溪溫泉街",
+    "category": "景點",
+    "buy_location": "札幌市定山溪",
+    "reason": "從札幌搭巴士約一小時可達，冬季有溫暖燈火與雪景。",
+    "id": "2a87fdd21cf94eb5993171eefb4a6c2e",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DhQHEB4Oak9/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "定山溪愉樂草庵",
+    "category": "住宿",
+    "buy_location": "札幌市定山溪",
+    "reason": "全客房皆有獨立檜柏木天然溫泉風呂，並提供免費包場浴池。",
+    "id": "bc886461740a4c888157ab382165f633",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DguoyX0tzrw/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "定山溪夏燈路",
+    "category": "活動體驗",
+    "buy_location": "札幌市定山溪",
+    "reason": "於定山溪神社等地舉辦，整個溫泉街會點亮柔和燈光。",
+    "id": "6511989d196540c78cd501e39bcbb15a",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DZcJ3TPRL1P/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "函館山夜景",
+    "category": "景點",
+    "buy_location": "函館市",
+    "reason": "世界級的百萬夜景，是函館旅遊不可錯過的經典景點。",
+    "id": "a1ba029f15a44fdab416940b0991c2cf",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DeeXfrZzZy5/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "五稜郭公園",
+    "category": "景點",
+    "buy_location": "函館市",
+    "reason": "從五稜郭塔俯瞰星形城郭，冬季積雪時輪廓最為清晰。",
+    "id": "9c77b48f07c64203b733ec50d4de75ed",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DhK7XmUEiMP/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "金森紅磚倉庫",
+    "category": "景點",
+    "buy_location": "函館市",
+    "reason": "充滿異國風情的港灣景點，適合欣賞海景與散步。",
+    "id": "3641df6072f144d88853b2beb77ccfa8",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DWLtkCjCWpo/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Dormy Inn Premium",
+    "category": "住宿",
+    "buy_location": "原文未註明",
+    "reason": "日系簡約風飯店，環境安靜舒適，早餐評價優良。",
+    "id": "583561c162a041c3976313ecd2328750",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@lin.wenching/post/DFSmcZUSNxN"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌市電一日券",
+    "category": "交通行程",
+    "buy_location": "札幌市",
+    "reason": "平日使用的划算票券，適合在札幌市區搭乘路面電車。",
+    "id": "ccd73243e8a54fa0a737da4e46ad8565",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DDPHZAAzOZD/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌市營地下鐵信用卡感應支付",
+    "category": "交通行程",
+    "buy_location": "札幌市",
+    "reason": "直接刷信用卡搭乘，系統會自動計算每日車資上限。",
+    "id": "2d05e831fe4f48fc849bfc1179f74985",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgNA5e1vowG/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌市營地下鐵一日乘車券",
+    "category": "交通行程",
+    "buy_location": "札幌市",
+    "reason": "適用札幌地下鐵全線，搭乘多次即可回本，是市區旅遊省錢的交通選擇。",
+    "id": "1a93ee11a6c243278f25afef4c6e9c7c",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DeWt1MmiCm7/",
+      "https://www.instagram.com/p/DhCNDFfhDNM/",
+      "https://www.threads.net/@roolez553/post/DETwRDUTOEN"
+    ],
+    "mention_count": 3,
+    "platforms": [
+      "Instagram",
+      "Threads"
+    ],
+    "last_seen": "2026-12-23",
+    "previous_ids": [
+      "4eaafc2287f241ddb1ac1ce314038a36"
+    ]
+  },
+  {
+    "item_name": "Kamikuru Pass 上川周遊券",
+    "category": "交通行程",
+    "buy_location": "北海道",
+    "reason": "包含指定路線的JR與巴士，適合不自駕的旅客進行區域旅遊。",
+    "id": "d9c55ff2be5a4c528b5b53868fa5b88f",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DfmozxtE0sI/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌市電",
+    "category": "交通行程",
+    "buy_location": "札幌",
+    "reason": "支援觸控支付，且土日祝日與年末年始享有單日搭乘兩次即封頂的優惠。",
+    "id": "786bac9c0fe94eaebb5473fb2a3fd2b5",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgRY0bKpnl4/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "JR北海道全道券",
+    "category": "交通行程",
+    "buy_location": "北海道",
+    "reason": "適合會搭乘往函館、網走等長程特急列車的旅客，比單買車票划算。",
+    "id": "dc40be0eb1134a7cb2fd648e9ad4cda7",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@kattynews/post/DErA_j_THWM"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "中央巴士札幌市內1日乘車券",
+    "category": "交通行程",
+    "buy_location": "札幌",
+    "reason": "適合札幌市區近郊旅遊的交通票券選擇，方便規劃行程。",
+    "id": "4be1f25c49b740c2b8225c724d78d072",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@roolez553/post/DETwRWiTg_q"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌登別區域4日Pass",
+    "category": "交通行程",
+    "buy_location": "札幌",
+    "reason": "往返札幌與登別泡溫泉，加上機場交通，比單買車票划算許多。",
+    "id": "6cb5d34de6944e868971c6779c9e7847",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@shion_hoshino/post/C-HRXKRSLFS"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "ドニチカキップ (週末假日地下鐵一日券)",
+    "category": "交通行程",
+    "buy_location": "札幌",
+    "reason": "僅需520日圓即可在週末假日無限搭乘札幌地下鐵，非常划算。",
+    "id": "9231ac706cac475d96551fa76cf93d68",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@arararamotoo/post/DInPWkUpo4Y"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "第一觀光與定鐵巴士套票",
+    "category": "交通行程",
+    "buy_location": "札幌",
+    "reason": "提供札幌市區往返滑雪場的巴士加一日券套票，方便旅客前往。",
+    "id": "e92aae5382974e95b303109dc875847b",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@snowboard_map/post/DEPsQeCTTU-"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌/新千歲機場來回巴士套票",
+    "category": "交通行程",
+    "buy_location": "札幌",
+    "reason": "包含機場來回與一日券，適合前往藏王溫泉滑雪場的旅客。",
+    "id": "c6b29dbcbec848c080f7239b7396f1e6",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@polar_bear_zao/post/DDezQEUyGba"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Santa Maria Novella 札幌三越店",
+    "category": "其他好物",
+    "buy_location": "札幌",
+    "reason": "販售傳統配方製作的香氛與草本產品，適合選購精緻伴手禮。",
+    "id": "5721987a9c764489b15599ba4d4c7f5f",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.com/@saron17/post/C7wHdRdps0f"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌藥妝",
+    "category": "爆紅小物/藥妝",
+    "buy_location": "札幌",
+    "reason": "提供免稅與額外折扣優惠，醫藥品、美妝與生活雜貨一站購足。",
+    "id": "57553e38c0db47cca76b4258bd89588e",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/CphNzYNO5Nf/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "札幌藥妝 狸小路大王大樓店",
+    "category": "爆紅小物/藥妝",
+    "buy_location": "札幌",
+    "reason": "兩層樓空間寬敞，商品種類齊全，包含醫藥品、美妝與角色商品。",
+    "id": "4b3454a0518746b1b44edfc452dfd3df",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DcqkdM8gMJJ/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Chiikawa Land",
+    "category": "IP商品/周邊",
+    "buy_location": "札幌",
+    "reason": "位於札幌PARCO百貨B2的官方專賣店，可購買各式吉伊卡哇周邊商品。",
+    "id": "c2675b51ab0d4df68010215d11cce78b",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DLr-b61TiUP/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "Nagano Market",
+    "category": "IP商品/周邊",
+    "buy_location": "札幌",
+    "reason": "位於札幌PARCO百貨7樓，販售作者Nagano筆下角色的專賣店。",
+    "id": "ed7464c3014a48b88ddd102be5c04f19",
+    "first_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DLr-b61TiUP/"
+    ],
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ],
+    "last_seen": "2026-12-23"
+  }
+]

@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id);
-const categories = ['伴手禮','超商美食','爆紅小物/藥妝','IP商品/周邊','其他好物','餐廳美食','咖啡甜點','景點','住宿','溫泉','活動體驗','逛街購物','交通行程','其他推薦'];
+const categories = ["伴手禮", "超商美食", "爆紅小物/藥妝", "IP商品/周邊", "餐廳美食", "咖啡甜點"];
 const colors = ['#e3f1f7','#ffebcf','#e0f1e8','#eee6fa','#fbe0d7'];
 const storageKey = 'hokkaido-wishes-v1';
 let items = [], category = '', mine = false, wishes = new Set();
@@ -11,8 +11,8 @@ function add(parent, tag, text, cls='') {
   parent.append(el);
   return el;
 }
-['全部', ...categories.slice(5), ...categories.slice(0,5)].forEach((name,i) => {
-  const btn = add($('cats'),'button',['▦ ','🍜 ','☕ ','🏔️ ','🏨 ','♨️ ','🎿 ','🛍️ ','🚆 ','📍 ','🍪 ','🍙 ','🧴 ','🧸 ','🎁 '][i]+name,i?'':'active');
+['全部', ...categories].forEach((name,i) => {
+  const btn = add($('cats'),'button',['▦ ','🍪 ','🍙 ','🧴 ','🧸 ','🍜 ','☕ '][i]+name,i?'':'active');
   btn.dataset.category=i?name:'';
   add(btn,'span','','count');
   btn.onclick = () => {
@@ -23,7 +23,7 @@ function add(parent, tag, text, cls='') {
 });
 let previews = {}, brands = {};
 function gallery(box,item,ix){
-  const fallback = 'assets/'+({'demo-1':0,'demo-2':1,'demo-3':2,'demo-6':4}[item.id] ?? ([0,1,3,2,3][ix] ?? 'north'))+'.svg';
+  const fallback = 'assets/'+({'demo-1':0,'demo-2':1,'demo-3':2,'demo-6':4}[item.id] ?? ([0,1,3,2,1,4][ix] ?? 'north'))+'.svg';
   const slides = [];
   for(const source of item.source_links){
     if(!/^https:\/\/(www\.)?(instagram\.com|threads\.(net|com))\//.test(source)) continue;
@@ -122,7 +122,7 @@ function card(item) {
   const tags=add(body,'div','','tags');
   item.platforms.forEach(p=>add(tags,'span',p,p));
   const place=add(body,'p','⚑ '+item.buy_location,'place');
-  if(ix>=5 && ix<=11){
+  if(['餐廳美食','咖啡甜點'].includes(item.category)){
     const map=add(place,'a','地圖 ↗');
     const location=item.buy_location==='原文未註明'?'':item.buy_location;
     map.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('北海道 '+location+' '+item.item_name);
@@ -199,7 +199,7 @@ async function load(name){
 }
 Promise.all([load('items'),load('meta'),load('previews').catch(()=>({})),load('brands').catch(()=>({}))]).then(([data,meta,photos,catalog])=>{
   previews=photos; brands=catalog;
-  items=data;
+  items=data.filter(item=>categories.includes(item.category));
   for(const item of items) for(const id of item.previous_ids || []){
     if(wishes.delete(id)) wishes.add(item.id);
   }
@@ -210,7 +210,7 @@ Promise.all([load('items'),load('meta'),load('previews').catch(()=>({})),load('b
   stats.replaceChildren();
   add(stats,'span','◷ 最後自動更新 '+(meta.last_updated?new Date(meta.last_updated).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false,dateStyle:'short',timeStyle:'short'}):'尚未執行'));
   add(stats,'span','推薦 '+items.length+' 項');
-  add(stats,'span','累計掃描 '+meta.total_posts+' 篇');
+  add(stats,'span','推薦貼文 '+meta.total_posts+' 篇');
   if(items.some(x=>x.sample)) $('demo').textContent='範例資料・推薦數為示意';
   render();
 }).catch(()=>{$('stats').textContent='資料載入失敗，請重新整理。';});

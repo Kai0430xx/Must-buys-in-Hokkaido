@@ -1470,9 +1470,10 @@
     "id": "9cf7419a546a42399865207150a57ce3",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.threads.net/@johny_sensei/post/DFxAKtKRWmz"
+      "https://www.threads.net/@johny_sensei/post/DFxAKtKRWmz",
+      "https://www.threads.net/@mogumogu_sakura_/post/C-kMQNeTUbU"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Threads"
     ],
@@ -1567,5 +1568,283 @@
       "Instagram"
     ],
     "last_seen": "2026-12-23"
+  },
+  {
+    "item_name": "六花亭 牡蠣おむすび",
+    "category": "超商美食",
+    "buy_location": "札幌市北海道神宮",
+    "reason": "每月朔日限定販售的牡蠣飯糰，選用當季食材製作，數量有限且賞味期限極短，非常美味。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@fukikoshi.y/post/DB07UD4S52X"
+    ],
+    "id": "f6dd7008c50644c49c0c284cbfe3fe59",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "北菓樓 夢不思議泡芙",
+    "category": "咖啡甜點",
+    "buy_location": "北海道小樽市",
+    "reason": "外皮酥脆且內餡奶香十足，是北菓樓極具人氣的招牌甜點，深受許多遊客喜愛。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DfpDOSwhHu-/"
+    ],
+    "id": "b49938718a924bfd8b3871c4afd55615",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "北菓樓 蘋果蛋糕",
+    "category": "伴手禮",
+    "buy_location": "北海道小樽市",
+    "reason": "每一口都能吃到豐富的蘋果果肉，口感紮實且香甜，非常適合作為搭配茶飲的點心。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DVFhvk1CeG5/"
+    ],
+    "id": "eb49d66f46c74c97b142f1fa5304d234",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "LeTAO 起司蛋糕",
+    "category": "伴手禮",
+    "buy_location": "北海道小樽市",
+    "reason": "北海道三大必吃甜點之一，原味起司蛋糕口感濃郁綿密，是該品牌的經典代表作。",
+    "variants": [
+      "原味"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DaFfkdTBwX1/"
+    ],
+    "id": "4c8804b83c77415da0c368536a561ba5",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "北菓樓 泡芙",
+    "category": "咖啡甜點",
+    "buy_location": "小樽",
+    "reason": "內餡奶香濃郁，口感非常厲害，是小樽當地非常受歡迎的甜點選擇。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.com/@hueepf/post/DCHZszFyoWT"
+    ],
+    "id": "98d7a3791089490286bd131a0056d398",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "Le Tao 費南雪",
+    "category": "咖啡甜點",
+    "buy_location": "小樽",
+    "reason": "現烤的費南雪口感酥脆，非常好吃，是該品牌在小樽分店的限定商品。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.com/@hueepf/post/DCHZszFyoWT"
+    ],
+    "id": "b582264d4379435eab23b1947c39eb21",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "Seicomart HOT CHEF 豬肉蓋飯",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "使用豆板醬與花椒油調味，呈現四川風味的豬肉蓋飯，是店內現做的熱門餐點。",
+    "variants": [
+      "麻辣豚丼"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DOXFikUkqcH/"
+    ],
+    "id": "a96c7208757e485593b7d1928a84b8c1",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Seicomart HOT CHEF 牛五花燒肉丼",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "セイコーマート推出的新商品，肉質與調味表現優秀，美味程度令人驚艷。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DaRk2eXRFWA/"
+    ],
+    "id": "7973e8e1fa924154a73a2f4a7456a8d7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Seicomart HOT CHEF 炸豬排丼",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "店內現做的經典熱食，以雞蛋包裹炸豬排，是北海道當地人與遊客都非常喜愛的招牌餐點。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@may775yoshida/post/DFyRBEBTOEp"
+    ],
+    "id": "9a629f04005b40cfb943c8cb3159c7d8",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "恵美須商店 黑舟盛",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "位於豐水薄野的餐廳，提供高CP值的海鮮料理，黑舟盛是店內推薦的特色餐點。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DgtrWtGoRv_/"
+    ],
+    "id": "90c1f5766bbd4bb0814c162595761cb5",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Lucky Pierrot 中華雞腿堡",
+    "category": "餐廳美食",
+    "buy_location": "函館",
+    "reason": "函館必吃的地方特色漢堡，肉質甘甜鹹香，搭配大份量生菜，是該品牌的王道招牌商品。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/Db2dRozTe-9/"
+    ],
+    "id": "87e869b1fd07498ea10f31bb21bedeb1",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Lucky Pierrot 幸運蛋堡",
+    "category": "餐廳美食",
+    "buy_location": "函館",
+    "reason": "函館知名漢堡連鎖店的熱門品項，口感豐富，是當地極具代表性的美食選擇。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/Db2dRozTe-9/"
+    ],
+    "id": "0c9bc6e3adac4832a185cf4cc2b868a6",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Lucky Pierrot 中華雞肉歐姆蛋包飯",
+    "category": "餐廳美食",
+    "buy_location": "函館",
+    "reason": "除了漢堡外，該店的歐姆蛋包飯也是人氣餐點，展現了函館在地連鎖店的獨特魅力。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/Db2dRozTe-9/"
+    ],
+    "id": "6ceb8408068b4015adb528365fd96521",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "幸運小丑漢堡店 起司薯條",
+    "category": "餐廳美食",
+    "buy_location": "函館市",
+    "reason": "裝在馬克杯中的特色起司薯條，是造訪幸運小丑漢堡店時不可錯過的熱門配餐選擇。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.threads.net/@somedaysgooddays/post/C9KgiJJvwwO"
+    ],
+    "id": "a633fcbb625343f0b0d33d3d85b8d0e5",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "初代 拉麵",
+    "category": "餐廳美食",
+    "buy_location": "千歲市新千歲機場",
+    "reason": "來自小樽的名店，在機場即可輕鬆品嚐到北海道道地且力道十足的拉麵風味。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/Df_IlTiAb2l/"
+    ],
+    "id": "bdbbf18f8bb543ccbb6a77662be21ac8",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "アソンブロッソ 炸薯條",
+    "category": "餐廳美食",
+    "buy_location": "千歲市新千歲機場",
+    "reason": "選用北海道產馬鈴薯製作，口感酥脆美味，是搭機前非常適合購買享用的在地特色點心。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/reel/DbqFu_FzTq8/"
+    ],
+    "id": "0f522ee5d37443558372945da3dc3221",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "高田屋 海鮮丼",
+    "category": "餐廳美食",
+    "buy_location": "函館市函館朝市",
+    "reason": "海膽鮮味濃郁，搭配飽滿鮭魚卵與北海道蟹腳，是海鮮控造訪函館朝市時的絕佳選擇。",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "source_links": [
+      "https://www.instagram.com/p/DWeHPqggasJ/"
+    ],
+    "id": "97df02e3c9c74fac907dd6ec10c1755c",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
   }
 ]

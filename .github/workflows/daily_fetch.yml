@@ -32,7 +32,9 @@ jobs:
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python scripts/fetch_and_merge.py
+        run: |
+          python scripts/check_sources.py
+          python scripts/fetch_and_merge.py
       - name: Save data
         run: |
           git config user.name "github-actions[bot]"

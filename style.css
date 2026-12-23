@@ -57,3 +57,4 @@ footer{text-align:center;padding:40px}button:hover,summary:hover{filter:brightne
 .photo:not(.real) span{background:#ffffffbc;color:#53697b}
 .arrow{top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;font:27px/1 sans-serif}
 .prev{left:10px}.next{right:10px}.heart,.badge{z-index:2}.badge{pointer-events:none}
+@media(max-width:960px){.filters{flex-wrap:wrap}label{flex-basis:100%}select{width:calc((100% - 24px)/3);padding:6px}}@media(max-width:540px){select{width:100%;font-size:14px}#area,#platform{width:calc(50% - 4px)}}

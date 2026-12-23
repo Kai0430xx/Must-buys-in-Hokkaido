@@ -31,7 +31,7 @@ class Daily(unittest.TestCase):
             path = f.DATA / "items.json"
             path.write_text(json.dumps(old))
             f.main()
-            self.assertEqual(mock.call_count, 29)
+            self.assertEqual(mock.call_count, 2 * len(f.GROUPS) + 1)
             first, = json.loads(path.read_text())
             self.assertEqual(first["mention_count"], 2)
             self.assertEqual(first["platforms"], ["Instagram", "Threads"])

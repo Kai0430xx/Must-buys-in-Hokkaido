@@ -4,6 +4,10 @@ on:
     - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
+      local_only:
+        description: 僅以品名、店名與地標搜尋
+        type: boolean
+        default: false
       specialties_only:
         description: 僅增量搜尋地方限定品、神社商品與酒類
         type: boolean
@@ -42,6 +46,7 @@ jobs:
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          LOCAL_ONLY: ${{ inputs.local_only }}
           SPECIALTIES_ONLY: ${{ inputs.specialties_only }}
           SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER }}
         run: |

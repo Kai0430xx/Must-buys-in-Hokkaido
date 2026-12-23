@@ -64,3 +64,34 @@ class FreeSearch(unittest.TestCase):
         with patch.dict(f.os.environ, SEARCH_PROVIDER=""), patch.object(f, "lookup", return_value=[]), patch.object(f.time, "sleep"):
             with self.assertRaises(RuntimeError):
                 f.search()
+
+
+class Specialties(unittest.TestCase):
+    def test_aliases_and_evidence(self):
+        for name in ("北海道神宮の梅酒", "神宫 梅酒", "神宮梅酒"):
+            self.assertEqual(f.normalize(name), "北海道神宮梅酒")
+        self.assertNotEqual(f.normalize("小樽梅酒"), f.normalize("神宮梅酒"))
+        self.assertTrue(f.shrine_wine("#北海道神宮 の梅酒"))
+        self.assertFalse(f.shrine_wine("北海道神宮賞梅"))
+        self.assertFalse(f.shrine_wine("伊勢神宮の梅酒"))
+
+    def test_short_and_duplicate_snippets(self):
+        link = "https://www.instagram.com/p/abc/"
+        def results(site, keyword):
+            if keyword == "北海道神宮 梅酒":
+                return [(link, "北海道神宮の梅酒", ""), (link + "?x=2", "北海道神宮の梅酒", "飲みやすい"),
+                        ("https://threads.com/@a/post/a1", "北海道神宮梅酒好喝", "")]
+            return []
+        with patch.dict(f.os.environ, SEARCH_PROVIDER="", SPECIALTIES_ONLY="true"), \
+                patch.object(f, "lookup", side_effect=results), patch.object(f.time, "sleep"):
+            posts = f.search()
+            self.assertEqual(len(posts), 2)
+            self.assertEqual(posts[0][2], "飲みやすい")
+
+    def test_local_clues_without_region(self):
+        self.assertTrue(f.shrine_wine("判官さま好吃，神宮梅酒也值得帶回家"))
+        self.assertFalse(f.shrine_wine("神宮梅酒"))
+        self.assertFalse(f.shrine_wine("札幌出發去伊勢神宮喝梅酒"))
+        self.assertIn("札幌", f.local_context("狸小路必吃"))
+        self.assertIn("北海道伴手禮", f.local_context("白い恋人が大好き"))
+        self.assertEqual(f.local_context("梅酒很好喝"), [])

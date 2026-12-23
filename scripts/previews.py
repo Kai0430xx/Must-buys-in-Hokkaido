@@ -26,14 +26,29 @@ class Preview(HTMLParser):
     def __init__(self):
         super().__init__()
         self.photos = []
+        self.description = ""
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "meta" and (attrs.get("property") or attrs.get("name")) == "og:description":
+            self.description = (attrs.get("content") or "")[:1000]
         if tag == "meta" and (attrs.get("property") or attrs.get("name")) in (
                 "og:image", "og:image:secure_url", "twitter:image"):
             url = attrs.get("content") or ""
             if image_url(url) and url not in self.photos:
                 self.photos.append(url)
+
+
+def description(link):
+    if not POST.fullmatch(link):
+        return ""
+    parser = Preview()
+    try:
+        with build_opener(PublicOnly()).open(link.replace("threads.net/", "threads.com/"), timeout=6) as response:
+            parser.feed(response.read(1200000).decode("utf-8", "replace"))
+    except (OSError, ValueError):
+        return ""
+    return parser.description
 
 
 def collect(link):

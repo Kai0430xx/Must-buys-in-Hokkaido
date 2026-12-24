@@ -404,13 +404,14 @@
     "id": "e0ee837961d74dde9c3347f318d48ace",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DdJY0_pzWc8/"
+      "https://www.instagram.com/reel/DdJY0_pzWc8/",
+      "https://www.instagram.com/reel/DhNlQQPS1Ho/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "item_name": "らーめん空 札幌すすきの店",
@@ -420,45 +421,55 @@
     "id": "61218b00f43240e8bcaf44ad8b1bd7e3",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DhJ3mt4Boj1/"
+      "https://www.instagram.com/reel/DhJ3mt4Boj1/",
+      "https://www.instagram.com/reel/DhJ_wITRlbD/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24",
+    "variants": [
+      "辣味噌拉麵"
+    ]
   },
   {
     "item_name": "味の三平",
     "category": "餐廳美食",
     "buy_location": "札幌",
-    "reason": "札幌味噌拉麵的元祖名店，店面隱藏在文具店的四樓，是極具特色的必訪名店。",
+    "reason": "札幌味噌拉麵的元祖名店，店面隱藏在文具店的四樓，是當地極具代表性的特色拉麵名店。",
     "id": "5a6c31c872564a84bb0dfc4a7e42c227",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DhDOdyTSBjH/"
+      "https://www.instagram.com/reel/DhDOdyTSBjH/",
+      "https://www.instagram.com/reel/DhJ3mt4Boj1/",
+      "https://www.instagram.com/reel/DhHalbizxu_/"
     ],
-    "mention_count": 1,
+    "mention_count": 3,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "item_name": "すみれ 薄野店",
     "category": "餐廳美食",
     "buy_location": "札幌",
-    "reason": "以濃厚味噌湯頭聞名的拉麵名店，是札幌拉麵的代表性選擇之一。",
+    "reason": "提供濃厚味噌湯頭，表面油脂能有效鎖住熱氣，非常適合喜歡重口味的拉麵愛好者。",
     "id": "2d3d1e4cfc7f4e15bffaf58a34a9e679",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DhDOdyTSBjH/"
+      "https://www.instagram.com/reel/DhDOdyTSBjH/",
+      "https://www.instagram.com/reel/DhHalbizxu_/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24",
+    "aliases": [
+      "すみれ薄野店"
+    ]
   },
   {
     "item_name": "えびそば一幻 總店",
@@ -1588,7 +1599,7 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "item_name": "六花亭 牡蠣おむすび",
@@ -1824,6 +1835,323 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
+    ]
+  },
+  {
+    "item_name": "妖精の森",
+    "category": "伴手禮",
+    "buy_location": "小樽市北菓樓小樽本館",
+    "reason": "作為小樽本館開店紀念商品誕生，是北菓樓極具代表性的年輪蛋糕，深受顧客喜愛。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/DMwaMCZJmPu/"
+    ],
+    "id": "5c5a70c9ac66479ebf1493a0db6002cd",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ソフトカツゲン",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "北海道在地人非常熟悉的經典乳酸飲料，是セイコーマート推薦的人氣定番商品之一。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/DfJgNcymQuS/"
+    ],
+    "id": "e17548e43e764b57a63768e8a2acd201",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Secoma 北海道牛乳ソフト",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "セイコーマート推出的高品質冰淇淋，帶有香甜的焦糖風味，是店內推薦的甜點選擇。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/Df0s5jXEirE/"
+    ],
+    "id": "51d6a479de5f456ca6e1c82f38d619fc",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Secoma 北海道チーズバー",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "セイコーマート販售的冰棒，搭配北海道產藍莓製成的自家製醬料，口感豐富美味。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/Dfs-f9oEvMI/"
+    ],
+    "id": "2722c657ea434ed2917f0603372e3061",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ミニチョコクロワッサン",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "セイコーマート的長銷熱賣商品，小巧好入口的巧克力可頌，經常一上架就銷售一空。",
+    "variants": [
+      "巧克力",
+      "原味"
+    ],
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.threads.net/@hiroko.0628/post/DGcHnuCSl7r"
+    ],
+    "id": "f30ff09e9cfb4593bb7f8d00be91f840",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "えびおにぎり",
+    "category": "餐廳美食",
+    "buy_location": "札幌市",
+    "reason": "えびそば一幻提供的特色飯糰，將蝦子的鮮味濃縮其中，是搭配拉麵的熱門加點品項。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/DgmfNumn0LS/"
+    ],
+    "id": "933df26ecb9a4b66b8bc74a36ddd47bc",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "石屋製菓 あんボヤージュ！どらやき",
+    "category": "伴手禮",
+    "buy_location": "新千歳空港",
+    "reason": "新千歳空港限定販售，紅豆餡與奶油的絕妙搭配，是編輯強烈推薦的必買伴手禮。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.threads.com/@sapporo_lover_/post/DFujjxdpbYZ"
+    ],
+    "id": "206f793f333948c28653a1b66f9e6770",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "玉藤豬排 札幌東急店",
+    "category": "餐廳美食",
+    "buy_location": "札幌市",
+    "reason": "豬排炸麵衣口感酥脆，肉質厚實多汁，是豬排愛好者在北海道不可錯過的厲害餐廳。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DUehiSxk14q/"
+    ],
+    "id": "51b0b043eaf44e6aa16dfab4c5848c7c",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "しろくま 札幌本店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "札幌知名的成吉思汗烤肉店，提供高品質的羊肉料理，是當地熱門的烤肉選擇。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/DVkureCkZDm/"
+    ],
+    "id": "5e0556e8e709456d8d3ad467d62990ba",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "炭火兜ひつじ",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "札幌名店，提供羊肩、羊腿及鹿肉，建議慢火烤至五分熟，調味能完美襯托肉質鮮味。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/Dge_WBjSGre/"
+    ],
+    "id": "c03235599ce34122aafa0d91cc2214df",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "すみれ",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "位於薄野地區，適合喜歡重口味的旅客，是札幌極具代表性的味噌拉麵名店。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DhJ3mt4Boj1/"
+    ],
+    "id": "f49fbb1c31854ccabe9aeee788a0be63",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "彩未",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "札幌極具人氣的拉麵店，雖然需要專程排隊，但其美味程度非常值得前往品嚐。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DhJ3mt4Boj1/"
+    ],
+    "id": "1db18b1c233f4ad48be85b151d2507b4",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "札幌ラーメン風来堂",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "提供味噌沾麵，店內環境舒適並提供免費Wifi與插座，適合在旅遊途中享用美食。",
+    "variants": [
+      "味噌沾麵"
+    ],
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DSunhXYEmPw/"
+    ],
+    "id": "b2fea4d0857b4a58bcd2219619a9eefc",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "拉麵喜一郎札內店",
+    "category": "餐廳美食",
+    "buy_location": "幕別町",
+    "reason": "位於十勝地區，使用十勝豬肉製作自家製叉燒，是當地值得收藏的美味味噌拉麵。",
+    "variants": [
+      "味噌拉麵"
+    ],
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DhSiU7CuSOX/"
+    ],
+    "id": "1ce60aeb68f84202b400fc388bb36e35",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "井兵衛",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "位於札幌場外市場，海鮮丼食材鮮甜，螃蟹、干貝與海膽等配料豐富，令人印象深刻。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DhQK8rxil-q/"
+    ],
+    "id": "2a4e5265f5bb4fd0bebe57d57b17f6f4",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "丼兵衛二條市場店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "海鮮直送的市場名店，特選朝市丼的海膽與干貝非常鮮甜，搭配的味噌湯也恰到好處。",
+    "variants": [
+      "特選さっぽろ朝市丼"
+    ],
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/p/Db0KS3fktJt/"
+    ],
+    "id": "85fcb86cd0ee44289fb758d6c1c8507c",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "おいよ粋な居酒屋大通北1条店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "位於札幌市中央區，氛圍熱鬧且接地氣的居酒屋，是當地非常推薦的用餐地點。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DYKJ-M6JcK_/"
+    ],
+    "id": "aaedc5a3911d448daf11a42580bc603b",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "魚金食堂",
+    "category": "餐廳美食",
+    "buy_location": "苫小牧市",
+    "reason": "位於機場附近，提供新鮮的海鮮料理，是當地非常推薦的海鮮餐廳。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.instagram.com/reel/DfExZC0yD28/"
+    ],
+    "id": "5535d6085ca74450bc82cdb5748bd9a9",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "マルトマ食堂",
+    "category": "餐廳美食",
+    "buy_location": "苫小牧市",
+    "reason": "以大份量海鮮料理聞名，特別是北寄貝咖哩，港口直送的北寄貝口感彈牙脆嫩，鮮味十足。",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "source_links": [
+      "https://www.threads.com/@linshibi/post/DAXpM_hTzXz"
+    ],
+    "id": "7a86d637052d41009a78d945bae604ce",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
     ]
   }
 ]

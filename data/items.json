@@ -222,24 +222,27 @@
     "item_name": "三方六",
     "category": "伴手禮",
     "buy_location": "北海道どさんこプラザ",
-    "reason": "北海道冬季限定的人氣商品，口感豐富，是當地非常受歡迎的甜點選擇。",
+    "reason": "柳月經典年輪蛋糕，口感芳醇，近年推出的鹹甜口味結合北海道奶油與鹽，冷熱食用皆宜。",
     "id": "0d68b9c094b6474ebd79f10c6b5c3ad0",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/p/Df9SKkUEwV5/"
+      "https://www.instagram.com/p/Df9SKkUEwV5/",
+      "https://www.instagram.com/p/DMhAr2vRIlm/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "aliases": [
       "三方六的小割奶油蘇格蘭口味",
       "三方六巧克力口味"
     ],
     "variants": [
       "小割奶油蘇格蘭",
-      "巧克力"
+      "巧克力",
+      "原味",
+      "しおバター"
     ],
     "previous_ids": [
       "babb6c2a84484c109090e409a7bc9171"
@@ -1585,7 +1588,7 @@
     "item_name": "北海道神宮梅酒",
     "category": "在地酒類",
     "buy_location": "札幌・北海道神宮",
-    "reason": "貼文特別推薦北海道神宮的梅酒，購買資訊可點開原文查看。",
+    "reason": "原文推薦把北海道神宮的梅酒帶回家，作為札幌之旅的伴手禮。",
     "id": "79ec07e677974023b523fcaa60be3851",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -1593,13 +1596,15 @@
       "https://www.instagram.com/p/DY9Nvukp5zd/",
       "https://www.instagram.com/p/Dgzdjq0mJt3/",
       "https://www.instagram.com/p/DeVG1aEEwXi/",
-      "https://www.instagram.com/p/Ddd0creG97l/"
+      "https://www.instagram.com/p/Ddd0creG97l/",
+      "https://www.instagram.com/reel/DdRYQVBpcPm/",
+      "https://www.instagram.com/reel/DV3D4ylgdsV/"
     ],
-    "mention_count": 5,
+    "mention_count": 7,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   {
     "item_name": "六花亭 牡蠣おむすび",
@@ -2152,6 +2157,422 @@
     "mention_count": 1,
     "platforms": [
       "Threads"
+    ]
+  },
+  {
+    "item_name": "Nikka Apple Wine",
+    "category": "在地酒類",
+    "buy_location": "北海道",
+    "reason": "以蘋果釀造酒與蒸餾酒調和，並於白蘭地酒桶熟成，開瓶香氣濃郁，純飲口感溫潤不嗆喉。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/Cka4e2DPPRI/"
+    ],
+    "id": "d8c561cf7c384d63b923af3d872739dc",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Seicomart 哈密瓜最中冰淇淋",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "北海道限定超商的經典冰品，口味純粹且甜度適中，是許多遊客與當地人推薦的必買好物。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/reel/DbdXCN4Sz9h/"
+    ],
+    "id": "0b2988e62aa541909eec3d2eb53a584f",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Seicomart 維他命卡斯提拉",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "北海道人從小吃到大的經典點心，充滿在地特色，是遊客在當地超商值得嘗試的懷舊風味。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/Df_92wUCJEe/"
+    ],
+    "id": "61ef7c22e103426b9eec6682b95a91d3",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "佐藤水産 昆布くずもち塩ソフト",
+    "category": "咖啡甜點",
+    "buy_location": "札幌市大通公園",
+    "reason": "夏季限定販售的特色冰淇淋，結合昆布葛餅與鹽味口感，在當地獲得極高評價。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DaFRgnokSvG/"
+    ],
+    "id": "22d091d1db6b42e888880d1a03d694e7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "美雪堂 草莓大福",
+    "category": "咖啡甜點",
+    "buy_location": "北海道小樽市",
+    "reason": "小樽名店製作，草莓大福體積大且口感極佳，更有灑上可可粉的進化版巧克力口味。",
+    "variants": [
+      "原味",
+      "巧克力"
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/CpoypxXJWxC/"
+    ],
+    "id": "2fd74b378732421fb907d6ecc651a7f7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "白色戀人 雪白蛋糕捲",
+    "category": "伴手禮",
+    "buy_location": "北海道",
+    "reason": "白色戀人推出的話題甜點，整條蛋糕呈現純淨無瑕的白色，外觀夢幻且引發熱烈討論。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@girlstalk.tw/post/C8UAYV-SP81"
+    ],
+    "id": "7f53ccde215043daab75d196ac15104f",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "LeTAO 紅茶巧克力餅乾",
+    "category": "伴手禮",
+    "buy_location": "北海道",
+    "reason": "LeTAO推出的紅茶風味巧克力餅乾，是北海道發源品牌中相當受歡迎的伴手禮選擇。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@natalie_iroiro/post/DCWNvN8TkCJ"
+    ],
+    "id": "748bee9618a54bf3a8941040a396f147",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "札幌農學校 北海道牛奶餅乾",
+    "category": "伴手禮",
+    "buy_location": "北海道",
+    "reason": "使用北海道產牛奶製作，口感濃郁，是當地非常經典且具代表性的餅乾伴手禮。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@natalie_iroiro/post/DCWNvN8TkCJ"
+    ],
+    "id": "25987c3a0dbe47e0a9ca2407ad9babc8",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "札幌農學校 開拓之詩巧克力餅乾",
+    "category": "伴手禮",
+    "buy_location": "北海道",
+    "reason": "札幌農學校推出的三層巧克力夾心餅乾，口感豐富，是值得推薦的北海道特色點心。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@natalie_iroiro/post/DCWNvN8TkCJ"
+    ],
+    "id": "b56fc9738f1b40a89446bc06b23c175e",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "LeTAO 雙層乳酪蛋糕",
+    "category": "咖啡甜點",
+    "buy_location": "小樽",
+    "reason": "使用北海道產鮮奶油與嚴選起司製作，是小樽洋菓子舖LeTAO的招牌經典甜點。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DNQKBSByc2o/"
+    ],
+    "id": "0da9b3b5a4a94866a766fe452506b945",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "SNOW CHEESE 夾心餅乾",
+    "category": "伴手禮",
+    "buy_location": "新千歲機場",
+    "reason": "新千歲機場的排隊名店，黑金配色禮盒包裝精緻，是極具人氣的機場限定伴手禮。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/reel/DbJ4D05Bu3R/"
+    ],
+    "id": "e0145fcef8e5475a988559fcbbb57087",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "LeTAO Sylvie 巧克力慕斯蛋糕",
+    "category": "咖啡甜點",
+    "buy_location": "新千歲機場",
+    "reason": "使用三種可可製作的三層巧克力慕斯蛋糕，口感層次豐富，是機場限定的精緻甜點。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DDcM7ISTKy6/"
+    ],
+    "id": "26c673d6cb0d46bba8fb13a1f2e06f7e",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "六花亭 萊姆葡萄夾心餅乾",
+    "category": "伴手禮",
+    "buy_location": "新千歲機場",
+    "reason": "北海道經典伴手禮，濃郁的萊姆葡萄內餡搭配酥脆餅乾，是遊客必買的甜點。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@vickykoyasu/post/C-sTCTnvOlE"
+    ],
+    "id": "74ae982479194abdb2f9fabf8ee3a4d5",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "六花亭 酒糖",
+    "category": "伴手禮",
+    "buy_location": "新千歲機場",
+    "reason": "六花亭的經典商品，外層糖衣包裹著酒液，口感獨特，是深受喜愛的伴手禮。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@vickykoyasu/post/C-sTCTnvOlE"
+    ],
+    "id": "27517b0ee8b94e649222f48157735f0e",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "ROYCE 巧克力麵包",
+    "category": "超商美食",
+    "buy_location": "新千歲機場",
+    "reason": "在機場專賣店販售的整塊巧克力麵包，濃郁的巧克力風味非常罪惡且美味。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@yh_jp_gyomu/post/DCDk-RdhsQO"
+    ],
+    "id": "bf5ca061d0ee416a8b043d1ac04bef5a",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "山頭火 鹽味拉麵",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "以獨特的豚骨白湯鹽味拉麵聞名，與傳統旭川醬油拉麵不同，確立了獨特風味。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DSeQip0CXEP/"
+    ],
+    "id": "b3b1a804c7634685b8646514d98246b2",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "味特本店 拉麵",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "入選拉麵百名店，位於繁華街區，是當地人飲酒後非常喜愛的經典拉麵店。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DX8Km_Ok07L/"
+    ],
+    "id": "6aa9f79550fb4fa3912e2d5cda7a56d2",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "旭川拉麵 かすい本店",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "營業至深夜的拉麵店，提供醬油、鹽味、味噌等多種口味，適合做為收尾的一餐。",
+    "variants": [
+      "醬油",
+      "鹽味",
+      "味噌",
+      "辛味噌"
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DhUMNayDlSP/"
+    ],
+    "id": "b4253cf66aa14922bd3dae64f92ce362",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "日晴堂 北海道卡士達布丁",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "使用酒井農場雞蛋製作，口感濃郁絲滑，是從前身店鋪時代就非常受歡迎的招牌甜點。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/p/DFNB49SyFqs/"
+    ],
+    "id": "50f9d84288a94ad1a3afe6bf2799cf1f",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ESPRESSO D WORKS 布丁",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "位於薄野的人氣咖啡廳，布丁口感濃郁絲滑，是店內最推薦的甜點品項之一。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/reel/DgpqGz5S0sC/"
+    ],
+    "id": "50c179f300c340f694e616f29dbb5617",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ESPRESSO D WORKS 舒芙蕾鬆餅",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "位於薄野的人氣咖啡廳，舒芙蕾鬆餅口感鬆軟，是店內極力推薦的必點甜點。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/reel/DgpqGz5S0sC/"
+    ],
+    "id": "77451dbbc7f34c8c8238b6cee179c8f9",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "森彥咖啡 Chiboust",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "森彥咖啡必點的甜點，口感綿密滑順，帶有濃郁奶香並以水果清爽調和，甜度適中。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@enjoylife.food_pets/post/DA3kLlUT-m5"
+    ],
+    "id": "52bc29fc7b4d4d15a8065af77cf2a4eb",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "patisserie cafe feve mont blanc",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "這間咖啡廳環境如童話般夢幻，蒙布朗口感細緻，搭配窗外雪景享用非常推薦。",
+    "variants": [
+      "草莓塔"
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.net/@x.yunny.x/post/DFIjbcZvkN7"
+    ],
+    "id": "8fc72d886c5847e1b82a083d0d7f1f49",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "ラーメン天金 醬油拉麵",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "旭川在地推薦的拉麵，湯頭風味純正且沒有怪味，是當地非常經典的美味選擇。",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.threads.com/@o.hana_yuka/post/DANeoe-SWhA"
+    ],
+    "id": "5709386d79aa40bb85a18d649a97cb4a",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "三代目 月見軒 味噌チャーシュー麺",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "老字號拉麵店的招牌味噌叉燒麵，湯頭濃郁，叉燒份量十足，深受在地人喜愛。",
+    "variants": [
+      "半チャーハン"
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "source_links": [
+      "https://www.instagram.com/reel/DUaFtCIknXo/"
+    ],
+    "id": "6e5a0cc6e97e4a668c9bf5ddbec989cb",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
     ]
   }
 ]

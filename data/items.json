@@ -252,26 +252,33 @@
     "item_name": "SNOWS 雪之夾心餅乾",
     "category": "伴手禮",
     "buy_location": "ANA FESTA、JAL PLAZA",
-    "reason": "北海道冬季限定甜點，使用直營牧場放牧牛乳製成生巧克力，口感滑順。",
+    "reason": "北海道熱門的生巧克力夾心餅乾，口感濃郁，是新千歲機場非常受歡迎的伴手禮選擇。",
     "id": "6be3e6653b274ae2b68bece25f5a09f3",
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/reel/DggQoDRH0YY/",
       "https://www.instagram.com/p/DWyjxXRCQGV/",
-      "https://www.instagram.com/reel/Dgn_Aq7lCKd/"
+      "https://www.instagram.com/reel/Dgn_Aq7lCKd/",
+      "https://www.threads.net/@food_yuru/post/C6BiKH6PWn0"
     ],
-    "mention_count": 3,
+    "mention_count": 4,
     "platforms": [
-      "Instagram"
+      "Instagram",
+      "Threads"
     ],
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-27",
     "previous_ids": [
       "c9c8c9a197514a97b00f06c699be965c",
       "87b9e9abd5d948e3bbb64512218bf11e"
     ],
     "aliases": [
       "SNOWS 雪花夾心餅乾",
-      "SNOWS 雪夾心餅乾（スノーサンド）"
+      "SNOWS 雪夾心餅乾（スノーサンド）",
+      "SNOWS スノーサンド"
+    ],
+    "variants": [
+      "生巧克力夾心餅乾",
+      "生松露巧克力"
     ]
   },
   {
@@ -446,13 +453,14 @@
     "source_links": [
       "https://www.instagram.com/reel/DhDOdyTSBjH/",
       "https://www.instagram.com/reel/DhJ3mt4Boj1/",
-      "https://www.instagram.com/reel/DhHalbizxu_/"
+      "https://www.instagram.com/reel/DhHalbizxu_/",
+      "https://www.instagram.com/reel/DhaVTykS30m/"
     ],
-    "mention_count": 3,
+    "mention_count": 4,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-27"
   },
   {
     "item_name": "すみれ 薄野店",
@@ -463,13 +471,14 @@
     "first_seen": "2026-12-23",
     "source_links": [
       "https://www.instagram.com/reel/DhDOdyTSBjH/",
-      "https://www.instagram.com/reel/DhHalbizxu_/"
+      "https://www.instagram.com/reel/DhHalbizxu_/",
+      "https://www.instagram.com/reel/DhaVTykS30m/"
     ],
-    "mention_count": 2,
+    "mention_count": 3,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "aliases": [
       "すみれ薄野店"
     ]
@@ -849,7 +858,7 @@
     "item_name": "豚丼のはなとかち",
     "category": "餐廳美食",
     "buy_location": "帶廣",
-    "reason": "在地人私心推薦的豚肉蓋飯老字號，美味程度讓人一試難忘，是帶廣必吃名物。",
+    "reason": "在地人私心推薦的帶廣名物豚肉蓋飯，口感令人一試難忘，是當地必吃的經典料理。",
     "id": "edee2802a7fb4f8ba86a0eb2a851fd9d",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -859,7 +868,7 @@
     "platforms": [
       "Threads"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-27"
   },
   {
     "item_name": "幸運小丑漢堡",
@@ -1599,13 +1608,15 @@
       "https://www.instagram.com/p/DeVG1aEEwXi/",
       "https://www.instagram.com/p/Ddd0creG97l/",
       "https://www.instagram.com/reel/DdRYQVBpcPm/",
-      "https://www.instagram.com/reel/DV3D4ylgdsV/"
+      "https://www.instagram.com/reel/DV3D4ylgdsV/",
+      "https://www.threads.com/@ssshih_h/post/DhCetNHIwrQ/"
     ],
-    "mention_count": 7,
+    "mention_count": 8,
     "platforms": [
-      "Instagram"
+      "Instagram",
+      "Threads"
     ],
-    "last_seen": "2026-12-26"
+    "last_seen": "2026-12-27"
   },
   {
     "item_name": "六花亭 牡蠣おむすび",
@@ -1833,14 +1844,18 @@
     "buy_location": "函館市函館朝市",
     "reason": "海膽鮮味濃郁，搭配飽滿鮭魚卵與北海道蟹腳，是海鮮控造訪函館朝市時的絕佳選擇。",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-27",
     "source_links": [
-      "https://www.instagram.com/p/DWeHPqggasJ/"
+      "https://www.instagram.com/p/DWeHPqggasJ/",
+      "https://www.instagram.com/reel/DezNVv4zhR1/"
     ],
     "id": "97df02e3c9c74fac907dd6ec10c1755c",
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
+    ],
+    "aliases": [
+      "高田屋海鮮丼"
     ]
   },
   {
@@ -1965,7 +1980,7 @@
     "buy_location": "札幌市",
     "reason": "豬排炸麵衣口感酥脆，肉質厚實多汁，是豬排愛好者在北海道不可錯過的厲害餐廳。",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "source_links": [
       "https://www.instagram.com/reel/DUehiSxk14q/"
     ],
@@ -2083,14 +2098,18 @@
     "buy_location": "札幌",
     "reason": "位於札幌場外市場，海鮮丼食材鮮甜，螃蟹、干貝與海膽等配料豐富，令人印象深刻。",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "source_links": [
-      "https://www.instagram.com/reel/DhQK8rxil-q/"
+      "https://www.instagram.com/reel/DhQK8rxil-q/",
+      "https://www.instagram.com/reel/Ddt10UXPZBU/"
     ],
     "id": "2a4e5265f5bb4fd0bebe57d57b17f6f4",
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
+    ],
+    "variants": [
+      "海鮮丼"
     ]
   },
   {
@@ -2132,9 +2151,9 @@
     "item_name": "魚金食堂",
     "category": "餐廳美食",
     "buy_location": "苫小牧市",
-    "reason": "位於機場附近，提供新鮮的海鮮料理，是當地非常推薦的海鮮餐廳。",
+    "reason": "位於機場附近，提供新鮮的海鮮料理，是前往北海道旅遊時推薦的優質海鮮餐廳。",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "source_links": [
       "https://www.instagram.com/reel/DfExZC0yD28/"
     ],
@@ -2150,7 +2169,7 @@
     "buy_location": "苫小牧市",
     "reason": "以大份量海鮮料理聞名，特別是北寄貝咖哩，港口直送的北寄貝口感彈牙脆嫩，鮮味十足。",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "source_links": [
       "https://www.threads.com/@linshibi/post/DAXpM_hTzXz"
     ],
@@ -2158,6 +2177,9 @@
     "mention_count": 1,
     "platforms": [
       "Threads"
+    ],
+    "variants": [
+      "北寄貝咖哩"
     ]
   },
   {
@@ -2733,9 +2755,9 @@
     "item_name": "札幌酒精工業 神宮の梅",
     "category": "在地酒類",
     "buy_location": "札幌市",
-    "reason": "使用北海道神宮境內採收的梅子釀造，是札幌限定的特別梅酒。",
+    "reason": "使用北海道神宮境內採收的梅子釀製，是札幌限定的特別梅酒，深受梅酒愛好者推薦。",
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "source_links": [
       "https://www.instagram.com/p/DdvseQzpWbf/"
     ],
@@ -2967,6 +2989,253 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
+    ]
+  },
+  {
+    "item_name": "ドラえもんカフェ どら焼き",
+    "category": "咖啡甜點",
+    "buy_location": "札幌市新千歲機場",
+    "reason": "位於新千歲機場哆啦A夢空中樂園內的咖啡廳，販售造型可愛的限定版銅鑼燒。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.net/@oniyan_grm/post/C2WN0UuRcdb"
+    ],
+    "id": "356123ac11c24102822713670ceee136",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "siretoco sky sweets クマゴロンソフト",
+    "category": "咖啡甜點",
+    "buy_location": "札幌市新千歲機場",
+    "reason": "在霜淇淋上放有可愛的小熊造型甜甜圈，外觀吸睛且口感豐富，是千歲地區的人氣甜點。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.net/@aru.sap.mom/post/C8g5nMcxIhZ"
+    ],
+    "id": "50faf9aedb084dac85ee22529b56eb56",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "六花亭 バターサンド",
+    "category": "伴手禮",
+    "buy_location": "札幌市新千歲機場",
+    "reason": "北海道經典的奶油葡萄夾心餅乾，濃郁奶香深受喜愛，是到訪北海道不可錯過的必買甜點。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.instagram.com/reel/DhcArBcBQ-d/"
+    ],
+    "id": "4922f3b4d0fa45408d7498838fd5c4db",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "拉奇小丑漢堡",
+    "category": "餐廳美食",
+    "buy_location": "函館",
+    "reason": "函館發源的在地漢堡店，招牌的中華雞腿堡與幸運瓜拿納汽水是當地必吃的經典美味。",
+    "variants": [
+      "中華雞腿堡",
+      "雞蛋漢堡",
+      "照燒漢堡"
+    ],
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.com/@ike_log/post/CuWAhBLyCov"
+    ],
+    "id": "0dcbf04b191641c08ab1d9a378ac3a88",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "拉奇小丑函館萬歲炒麵",
+    "category": "超商美食",
+    "buy_location": "北海道",
+    "reason": "由知名在地漢堡店拉奇小丑監修的炒麵，是羅森超商推出的特色聯名商品。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.com/@cocolo_the_sea/post/C__xHlnzsHk"
+    ],
+    "id": "f09e54d32f5f483094a220eece04c3e8",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "拉奇小丑福袋",
+    "category": "伴手禮",
+    "buy_location": "函館",
+    "reason": "內含金券與商品，今年特別附贈實用的隨行杯，是當地人氣的超值福袋組合。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.com/@ogawa.satosi/post/DDq_BWbzYyA"
+    ],
+    "id": "3a090a2309364756bca8d4c2f38efd29",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "札幌農學校餅乾",
+    "category": "伴手禮",
+    "buy_location": "新千歲機場",
+    "reason": "機場現烤的餅乾口感極佳，是北海道非常經典且適合分送親友的熱門伴手禮。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.net/@____yu.y/post/DAsVcYAP9BQ"
+    ],
+    "id": "a49865cecf2f4be2bfee4840b420fe23",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "道下食堂 道下丼",
+    "category": "餐廳美食",
+    "buy_location": "函館朝市",
+    "reason": "店內人氣第一名的招牌丼飯，嚴選四種豪華海鮮食材，是市場內極具代表性的美味。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.instagram.com/p/DJpfYmRg3qn/"
+    ],
+    "id": "84258d91778a424e81581d10b48fd2cc",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "奧芝商店湯咖哩",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "以元祖蝦湯底聞名，湯頭濃郁鮮美，招牌漢堡排或綜合蝦湯咖哩皆為強推必點。",
+    "variants": [
+      "招牌漢堡排",
+      "綜合蝦湯咖哩"
+    ],
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.instagram.com/reel/DRcaG7Mj6bw/"
+    ],
+    "id": "74b98a3e40d640e091a06875f5665d33",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "一藏拉麵",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "位於拉麵橫丁內，主打特色鮭魚湯頭，搭配滿滿蔥花與叉燒，風味獨特且用料實在。",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.instagram.com/reel/DVL5xSxkoGJ/"
+    ],
+    "id": "c0c3a647d7734870bbcad90517fdbd50",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "蝦味拉麵一幻總本店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "提供不同濃度與湯頭選擇，蝦味濃郁鮮美，可自由搭配鹽味、醬油或味噌口味。",
+    "variants": [
+      "鹽味",
+      "醬油",
+      "味噌"
+    ],
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.com/@meiwen_lu/post/DCBqnhHzYzn"
+    ],
+    "id": "414e462762d74fbcad6e97a26478eb91",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "おいらの干物漁太",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "位於東區伏古，海鮮丼用料豐富，厚切魚片層層堆疊並鋪上鮭魚卵，視覺與味覺皆滿足。",
+    "variants": [
+      "海鮮丼"
+    ],
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.instagram.com/p/DhZVnL8FAVw/"
+    ],
+    "id": "bbd9a4d32ccf49419e4521db4a106732",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "世壱屋札幌南二条店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "海膽專門店，滿滿的海膽鋪在白飯上，入口鮮甜幸福感十足，是海膽控的必訪餐廳。",
+    "variants": [
+      "海膽丼"
+    ],
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.instagram.com/p/DhOGydME51J/"
+    ],
+    "id": "5873ae9e55cc4c99ba845e8464eaaa88",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "小熊商店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "主打每日少量新鮮進貨的漁獲，海鮮丼鮮美無倫，每位客人皆附贈當季魚骨味噌湯。",
+    "variants": [
+      "海鮮丼"
+    ],
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "source_links": [
+      "https://www.threads.net/@williameatsallthetime/post/DGfj8HmSJTq"
+    ],
+    "id": "487a1ba4d02f4395905dbdd767eeadd7",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
     ]
   }
 ]

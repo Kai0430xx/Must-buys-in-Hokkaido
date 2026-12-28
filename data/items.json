@@ -1609,14 +1609,15 @@
       "https://www.instagram.com/p/Ddd0creG97l/",
       "https://www.instagram.com/reel/DdRYQVBpcPm/",
       "https://www.instagram.com/reel/DV3D4ylgdsV/",
-      "https://www.threads.com/@ssshih_h/post/DhCetNHIwrQ/"
+      "https://www.threads.com/@ssshih_h/post/DhCetNHIwrQ/",
+      "https://www.instagram.com/p/CuTnpMDpoJn/"
     ],
-    "mention_count": 8,
+    "mention_count": 9,
     "platforms": [
       "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   {
     "item_name": "六花亭 牡蠣おむすび",
@@ -3233,6 +3234,106 @@
       "https://www.threads.net/@williameatsallthetime/post/DGfj8HmSJTq"
     ],
     "id": "487a1ba4d02f4395905dbdd767eeadd7",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "大黑屋成吉思汗烤肉",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "羊肉沒有騷味，烤到外焦內嫩，是目前心中排行第一名的成吉思汗烤肉名店，小孩也愛吃。",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "source_links": [
+      "https://www.threads.net/@rainail_s/post/DC4Dld-SQtJ"
+    ],
+    "id": "4e187a3fd3a9452296379076aed687d1",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "炭火兜成吉思汗烤肉",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "提供鹿肉、羊肩與羊腿等肉品，調味不會遮蓋肉味，建議慢火烤至五分熟，是札幌名店。",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "source_links": [
+      "https://www.threads.net/@boringstupidwalk/post/DE5Hl_GzPQ1"
+    ],
+    "id": "017b9a9f662d4c45abf7c11a13f05c41",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "日晴堂布丁",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "使用酒井農場雞蛋製作，原料全部來自北海道，是從前身咖啡廳時代就超紅的必點甜點。",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "source_links": [
+      "https://www.instagram.com/p/DFNB49SyFqs/"
+    ],
+    "id": "0519546f0da64d64b5b9796775b43c40",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ESPRESSO D WORKS 布丁與舒芙蕾鬆餅",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "位於薄野，交通方便，布丁口感濃郁絲滑，舒芙蕾鬆餅也是店內最推薦的甜點品項。",
+    "variants": [
+      "布丁",
+      "舒芙蕾鬆餅"
+    ],
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "source_links": [
+      "https://www.instagram.com/reel/DgpqGz5S0sC/"
+    ],
+    "id": "5989ab33672040548db8f05aba9654a6",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "北菓樓札幌本館限定商品",
+    "category": "伴手禮",
+    "buy_location": "札幌",
+    "reason": "由美術館重生而成的建築，店內販售多款僅在札幌本館才能買到的限定伴手禮點心。",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "source_links": [
+      "https://www.instagram.com/reel/C-P9Wm-PIaw/"
+    ],
+    "id": "624acb61d54142f98d35b3bf8d76535b",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "喫茶カルメル堂起司蛋糕",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "隱身於市中心的咖啡廳，起司蛋糕口感綿密，奶香濃郁，非常適合搭配咖啡享用。",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "source_links": [
+      "https://www.threads.com/@chyuling/post/C5BKD2yv5lt"
+    ],
+    "id": "4f6e32d0fd77406d865674eabeb15872",
     "mention_count": 1,
     "platforms": [
       "Threads"

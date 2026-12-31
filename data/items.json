@@ -252,7 +252,7 @@
     "item_name": "SNOWS 雪之夾心餅乾",
     "category": "伴手禮",
     "buy_location": "ANA FESTA、JAL PLAZA",
-    "reason": "北海道熱門的生巧克力夾心餅乾，口感濃郁，是新千歲機場非常受歡迎的伴手禮選擇。",
+    "reason": "使用冬季放牧牛乳製作的冬季限定品牌，口感濃郁，是新千歲機場內非常熱門的限定甜點。",
     "id": "6be3e6653b274ae2b68bece25f5a09f3",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -266,7 +266,7 @@
       "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-31",
     "previous_ids": [
       "c9c8c9a197514a97b00f06c699be965c",
       "87b9e9abd5d948e3bbb64512218bf11e"
@@ -278,7 +278,9 @@
     ],
     "variants": [
       "生巧克力夾心餅乾",
-      "生松露巧克力"
+      "生松露巧克力",
+      "白",
+      "黑"
     ]
   },
   {
@@ -865,7 +867,10 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-31",
+    "aliases": [
+      "小樽 あかり鮨"
+    ]
   },
   {
     "item_name": "豚丼のはなとかち",
@@ -1298,17 +1303,18 @@
     "item_name": "BLUE POND",
     "category": "咖啡甜點",
     "buy_location": "新千歲機場",
-    "reason": "大丸札幌店的人氣甜點，口感香脆且入口即化，目前僅在新千歲機場可購得。",
+    "reason": "新千歲機場內北海道本舗限定販售的稀有甜點，是機場內極具話題性的伴手禮選擇。",
     "id": "d8d0211e5b95463dad933ef486a23260",
     "first_seen": "2026-12-23",
     "source_links": [
-      "https://www.instagram.com/reel/DhJ835lxLoH/"
+      "https://www.instagram.com/reel/DhJ835lxLoH/",
+      "https://www.instagram.com/reel/DhRLvlusxz_/"
     ],
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-31"
   },
   {
     "item_name": "きのとや 極上牛乳霜淇淋",
@@ -1549,7 +1555,7 @@
     "item_name": "北菓樓 夢不思議泡芙",
     "category": "咖啡甜點",
     "buy_location": "北海道北菓樓",
-    "reason": "小樽必吃的人氣甜點，外皮酥脆，內餡充滿濃郁奶香，是許多遊客到訪時的指定美食。",
+    "reason": "內餡奶香十足且份量飽滿，外皮口感獨特，是北海道名店北菓樓極具代表性的必吃甜點。",
     "id": "ae02d6b4985c47f5ad3ca807f6a70e7c",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -1560,7 +1566,7 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "aliases": [
       "夢不思議泡芙"
     ],
@@ -1642,7 +1648,7 @@
       "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   {
     "item_name": "六花亭 牡蠣おむすび",
@@ -2236,7 +2242,7 @@
     "buy_location": "北海道",
     "reason": "北海道限定超商的經典冰品，口味純粹且甜度適中，是許多遊客與當地人推薦的必買好物。",
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-31",
     "source_links": [
       "https://www.instagram.com/reel/DbdXCN4Sz9h/"
     ],
@@ -3042,9 +3048,9 @@
     "item_name": "ドラえもんカフェ どら焼き",
     "category": "咖啡甜點",
     "buy_location": "札幌市新千歲機場",
-    "reason": "位於新千歲機場哆啦A夢空中樂園內的咖啡廳，販售造型可愛的限定版銅鑼燒。",
+    "reason": "位於新千歲機場的哆啦A夢咖啡廳，造型可愛且為園區限定的特色甜點，非常值得品嚐。",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-31",
     "source_links": [
       "https://www.threads.net/@oniyan_grm/post/C2WN0UuRcdb"
     ],
@@ -3337,13 +3343,13 @@
     "item_name": "ESPRESSO D WORKS 布丁與舒芙蕾鬆餅",
     "category": "咖啡甜點",
     "buy_location": "札幌",
-    "reason": "位於薄野，交通方便，布丁口感濃郁絲滑，舒芙蕾鬆餅也是店內最推薦的甜點品項。",
+    "reason": "位於札幌薄野的咖啡廳，布丁口感濃郁絲滑，舒芙蕾鬆餅也是店內非常推薦的甜點品項。",
     "variants": [
       "布丁",
       "舒芙蕾鬆餅"
     ],
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-31",
     "source_links": [
       "https://www.instagram.com/reel/DgpqGz5S0sC/"
     ],
@@ -3635,14 +3641,15 @@
     "item_name": "神宮茶屋餅",
     "category": "伴手禮",
     "buy_location": "札幌市北海道神宮",
-    "reason": "北海道神宮境內販售的特色點心，口感清爽，是參拜時適合購買的紀念品。",
+    "reason": "於北海道神宮境內神宮茶屋販售的年末年始限定點心，是參拜時值得品嚐的在地特色甜食。",
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "source_links": [
-      "https://www.threads.net/@nana_emori/post/DFBuPYBzy1K"
+      "https://www.threads.net/@nana_emori/post/DFBuPYBzy1K",
+      "https://www.threads.com/@sapporosokuho/post/CxxahqRxHph"
     ],
     "id": "ad5dd4fd208148d79321914463e5cfdb",
-    "mention_count": 1,
+    "mention_count": 2,
     "platforms": [
       "Threads"
     ]
@@ -4189,6 +4196,286 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
+    ]
+  },
+  {
+    "item_name": "ニセコメイプルバター",
+    "category": "伴手禮",
+    "buy_location": "千歲市新千歲機場",
+    "reason": "於新千歲機場北海道本舗限定販售，是機場內難得一見的特色甜點，適合作為伴手禮。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DhRLvlusxz_/"
+    ],
+    "id": "e7eb7d3362904f1c906cb1c6a49b3da5",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "北菓樓 開拓米果",
+    "category": "伴手禮",
+    "buy_location": "北海道",
+    "reason": "嚴選北海道糯米製作，經過七天繁複工序，結合各地海鮮特色，口感酥脆且香氣十足。",
+    "variants": [
+      "甜蝦",
+      "帆立貝"
+    ],
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/p/DWqF-wxjwbH/"
+    ],
+    "id": "99295cd54b2547258aaa325ca1b83dc8",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ジンギスカン羊師",
+    "category": "餐廳美食",
+    "buy_location": "札幌市",
+    "reason": "位於札幌すすきの，是推薦給初次造訪北海道的遊客品嚐成吉思汗烤肉的熱門餐廳選擇。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DMNUV91RRQM/"
+    ],
+    "id": "cdcc485161064673af93c693f3472d13",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "KINOTOYA 牛奶雪糕",
+    "category": "咖啡甜點",
+    "buy_location": "新千歲機場",
+    "reason": "新千歲機場內的人氣甜點，濃郁的牛奶風味雪糕是機場內不可錯過的必吃美食之一。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DWQ-usDk01G/"
+    ],
+    "id": "14d17c51046d461eafd79f30bd3bbb0f",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "日晴堂卡士達布丁",
+    "category": "咖啡甜點",
+    "buy_location": "札幌市狸小路",
+    "reason": "使用酒井農場雞蛋製作，原料講究，是從前身咖啡廳時期就非常紅的招牌甜點。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/p/DFNB49SyFqs/"
+    ],
+    "id": "3dd2e06b848144a78bb838a1a2ee0fca",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "あんと茶と北海道牛奶冰淇淋",
+    "category": "咖啡甜點",
+    "buy_location": "札幌市狸小路",
+    "reason": "位於狸小路附近的日式甜點店，北海道牛奶冰淇淋口感濃郁，是逛街累了休息的好選擇。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DewaT4hPdQu/"
+    ],
+    "id": "55b74c51ace547e683330212baaa1996",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "patisserie cafe feve",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "這間咖啡廳搭配窗外的雪景非常夢幻，宛如童話場景，店內的蒙布朗甜點非常值得一試。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.threads.net/@x.yunny.x/post/DFIjbcZvkN7"
+    ],
+    "id": "e813dd1220bd49c3a13996160ec43e9d",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "ラーメン専門ひまわり",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "位於旭川的拉麵專門店，是當地具代表性且值得品嚐的拉麵名店之一。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DTpdxl4ErWM/"
+    ],
+    "id": "f44885fdccaa4243ba279f32bd24fc63",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ラーメンの蜂屋",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "旭川知名的老字號拉麵店，以獨特的風味聞名，是當地拉麵愛好者不可錯過的選擇。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DTpdxl4ErWM/"
+    ],
+    "id": "5065b23467274b1eb161fe5b6859479d",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "麺屋秘蔵",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "位於旭川的拉麵店，提供在地人推薦的美味拉麵，是當地值得造訪的餐飲選擇。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DTpdxl4ErWM/"
+    ],
+    "id": "0802b841c20c4012b528239dafcb5cc7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ラーメンふるき",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "旭川的傳說級拉麵店，營業時間有限且需記帳，是當地拉麵文化中不可或缺的指標性店家。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/p/DYCF-6PESwe/"
+    ],
+    "id": "73b111f63754449fa84a49b821b90fa7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "旭川みそラーメン",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "在寒冷季節特別推薦的味噌拉麵，湯頭コク深且充滿旨味，能溫暖身心。",
+    "variants": [
+      "味噌拉麵",
+      "辛味噌拉麵"
+    ],
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/p/DVk2EjykYVd/"
+    ],
+    "id": "9ec04836334a41fc93b7a6ab4a7d4b6e",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "三代目 月見軒",
+    "category": "餐廳美食",
+    "buy_location": "旭川",
+    "reason": "旭川的老字號拉麵店，推薦味噌叉燒麵搭配半份炒飯，是當地極具人氣的經典組合。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DUaFtCIknXo/"
+    ],
+    "id": "08989536a9e241449bc44c566557b7c7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "伊勢鮨",
+    "category": "餐廳美食",
+    "buy_location": "小樽",
+    "reason": "小樽的壽司名店，其名物花枝麵搭配海膽醬汁風味獨特，是非常值得體驗的一餐。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DhjxM3XztS-/"
+    ],
+    "id": "7f78ad013f00455f8f374488b79db05b",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "おたる政寿司 本店",
+    "category": "餐廳美食",
+    "buy_location": "小樽",
+    "reason": "小樽的老字號壽司店，提供高品質的握壽司套餐，是體驗道地職人技藝的絕佳選擇。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/reel/DhjxM3XztS-/"
+    ],
+    "id": "d1c47c0ed43f4b93be87bca533adbf99",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "回転すし活一鮮南3条店",
+    "category": "餐廳美食",
+    "buy_location": "札幌",
+    "reason": "食材新鮮且品質優良，價格合理，是與親友共享美味壽司的推薦選擇。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.instagram.com/p/C1G2ow1v0na/"
+    ],
+    "id": "a291c4bba6d4428bb046d08536b53f7a",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Hanatokachi（豚丼のはなとかち）",
+    "category": "餐廳美食",
+    "buy_location": "帶廣",
+    "reason": "在地人私心推薦的豚丼老字號，美味程度讓人一試難忘，是帶廣必吃的名物料理。",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "source_links": [
+      "https://www.threads.net/@yinsin.eat/post/DFPgUzDTKoG"
+    ],
+    "id": "0b007adf846a4c4f86920fe876c25ce6",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
     ]
   }
 ]

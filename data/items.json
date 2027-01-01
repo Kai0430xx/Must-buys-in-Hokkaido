@@ -348,7 +348,7 @@
     "item_name": "月と灯 tsukitoakari",
     "category": "餐廳美食",
     "buy_location": "札幌",
-    "reason": "提供豪華的肉類與海鮮料理，特別推薦うにくら肉寿司，且店內水果沙瓦可愛好拍。",
+    "reason": "提供北海道食材創作料理，其中うにくら肉寿司贅沢感十足，且店內水果沙瓦可愛好拍。",
     "id": "3be1f861d2b24e14bdcb590837dafb2c",
     "first_seen": "2026-12-23",
     "source_links": [
@@ -358,7 +358,7 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-26"
+    "last_seen": "2027-01-01"
   },
   {
     "item_name": "北海道海鮮居酒屋 てっちゃん",
@@ -390,7 +390,7 @@
     "platforms": [
       "Instagram"
     ],
-    "last_seen": "2026-12-23"
+    "last_seen": "2027-01-01"
   },
   {
     "item_name": "カフェ・ド・ソワレ",
@@ -552,14 +552,15 @@
     "source_links": [
       "https://www.instagram.com/p/DTpNtJoFOBY/",
       "https://www.threads.com/@drink_like_a_local/post/DEcvVeuP-iT",
-      "https://www.threads.net/@nu_fooddiary/post/DDHvGrNT0Nu"
+      "https://www.threads.net/@nu_fooddiary/post/DDHvGrNT0Nu",
+      "https://www.instagram.com/reel/DhcKrGlTXie/"
     ],
-    "mention_count": 3,
+    "mention_count": 4,
     "platforms": [
       "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "aliases": [
       "BARISTART COFFEE"
     ]
@@ -1648,7 +1649,7 @@
       "Instagram",
       "Threads"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "item_name": "六花亭 牡蠣おむすび",
@@ -2031,7 +2032,7 @@
     "buy_location": "札幌",
     "reason": "札幌知名的成吉思汗烤肉店，提供高品質的羊肉料理，是當地熱門的烤肉選擇。",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2027-01-01",
     "source_links": [
       "https://www.instagram.com/p/DVkureCkZDm/"
     ],
@@ -2039,6 +2040,9 @@
     "mention_count": 1,
     "platforms": [
       "Instagram"
+    ],
+    "aliases": [
+      "しろくま 札幌 本店"
     ]
   },
   {
@@ -3577,9 +3581,9 @@
     "item_name": "Hakodate Shio Ramen Shinano 鹽味拉麵",
     "category": "餐廳美食",
     "buy_location": "北海道函館市",
-    "reason": "提供清澈的鹽味湯頭搭配細麵，是函館旅行途中非常順路且經典的拉麵選擇。",
+    "reason": "位於函館車站對面，以清澈的鹽味湯頭搭配細麵，是當地旅行順路且評價極高的經典拉麵。",
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "source_links": [
       "https://www.instagram.com/p/DctD4SMk4Lg/"
     ],
@@ -4046,14 +4050,14 @@
     "item_name": "一幻 蝦味拉麵",
     "category": "餐廳美食",
     "buy_location": "札幌市",
-    "reason": "提供不同濃度與湯頭選擇，可搭配鹽味、醬油或味噌，蝦味濃郁且具特色。",
+    "reason": "蝦味湯頭濃郁，可選擇不同濃度及湯底口味，是札幌著名的蝦味拉麵名店，深受食客喜愛。",
     "variants": [
       "鹽味",
       "味噌",
       "醬油"
     ],
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "source_links": [
       "https://www.threads.net/@meiwen_lu/post/DCBqnhHzYzn"
     ],
@@ -4476,6 +4480,236 @@
     "mention_count": 1,
     "platforms": [
       "Threads"
+    ]
+  },
+  {
+    "item_name": "FIGHTERS DINING ROSTER",
+    "category": "餐廳美食",
+    "buy_location": "千歲市",
+    "reason": "位於新千歲機場，嚴選北海道在地食材製作多樣化餐點，是機場內極具特色的推薦餐廳。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/p/DbkuboYmHhI/"
+    ],
+    "id": "9b24423f1f374261ae1e37568f74b211",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "きのとや 極上牛乳ソフト",
+    "category": "咖啡甜點",
+    "buy_location": "千歲市",
+    "reason": "新千歲機場必吃甜點，口感極致濃郁的牛乳霜淇淋，是許多旅客推薦的機場美食清單之一。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DgWczPiBGq0/"
+    ],
+    "id": "bb3f4b5d49e445049af3011c6be4ba73",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "よつ葉ホワイトコージ",
+    "category": "咖啡甜點",
+    "buy_location": "千歲市",
+    "reason": "使用北海道優質乳製品製作，提供高品質的乳製品甜點與餐點，是機場內的人氣美食選擇。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DgWczPiBGq0/"
+    ],
+    "id": "26aebb230ff7485c92146cbc06948206",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "炭焼き豚どんのぶた八",
+    "category": "餐廳美食",
+    "buy_location": "帶廣市",
+    "reason": "位於帶廣的炭火燒肉豚丼專門店，提供道地的十勝名物豚丼，是當地極具代表性的美食。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/p/DhMxP5iErvy/"
+    ],
+    "id": "c86a861089c548a4936a2836fbbb71c8",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "鶴橋",
+    "category": "餐廳美食",
+    "buy_location": "帶廣市",
+    "reason": "以秘傳味噌醬汁調味的豚丼聞名，搭配豆腐湯，是只有親自前往才能品嚐到的獨特風味。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/p/DfJkTP9kpz4/"
+    ],
+    "id": "a16e6168097d4c0a9b10b7162791de90",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "ゆうたく",
+    "category": "餐廳美食",
+    "buy_location": "帶廣市",
+    "reason": "帶廣當地受歡迎的豚丼店，提供經典風味的豚丼，是當地人推薦的豚丼名單之一。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.threads.net/@notama2841/post/C9j0GBqp7Wl"
+    ],
+    "id": "8724b1e0ffe6479b938f16fe504097ad",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "NIWAKARA",
+    "category": "餐廳美食",
+    "buy_location": "帶廣市",
+    "reason": "位於十勝Hills的咖啡廳，使用曼加利察豬肉並加上起司，提供獨特的洋風豚丼料理。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.threads.net/@notama2841/post/C9j0GBqp7Wl"
+    ],
+    "id": "868ed5ff6221463c8393a5985b687f57",
+    "mention_count": 1,
+    "platforms": [
+      "Threads"
+    ]
+  },
+  {
+    "item_name": "森彥 咖啡 本店",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "自1996年開業的木造老宅咖啡廳，氛圍懷舊且具代表性，是札幌極具人氣的咖啡名店。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DbfMhQSvyBK/"
+    ],
+    "id": "80cca42c0e894489b9d8fb23ac7ae2c8",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Mermaid Coffee Roasters 札幌店",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "結合北海道傳統愛奴元素與異國風格，主打自家烘焙咖啡豆，提供舒適的咖啡空間。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DfLwMbGTbUD/"
+    ],
+    "id": "3b00d3db758c4c29afbaeada86ea8cb7",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "Parfaiteria mil",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "位於狸小路，提供適合宵夜的聖代，並有推出哥吉拉聯名限定款，是札幌熱門的甜點店。",
+    "variants": [
+      "哥吉拉聯名限定聖代"
+    ],
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DgctOVcRpoz/"
+    ],
+    "id": "eabe695f96f042e5a5b63c394a2afb90",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "日晴堂",
+    "category": "咖啡甜點",
+    "buy_location": "札幌",
+    "reason": "招牌北海道卡士達布丁使用酒井農場雞蛋，焦糖微苦配上鮮奶油，口感層次豐富。",
+    "variants": [
+      "北海道卡士達布丁"
+    ],
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/Df1xhRUCWd3/"
+    ],
+    "id": "22f4d0f01b3b437ab0027de58b384990",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "一文字 鹽味拉麵",
+    "category": "餐廳美食",
+    "buy_location": "函館市",
+    "reason": "淡麗系雞湯底充滿鮮味，雞油香氣濃郁，是函館知名的百名店拉麵，在家也能享用美味。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/C0CSJLhvaVK/"
+    ],
+    "id": "7a2d7a749d9d451587bb8e88e29130fa",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "信月 鹽味拉麵",
+    "category": "餐廳美食",
+    "buy_location": "札幌市",
+    "reason": "雞湯底加入薑末，湯頭清澈透明，生薑不僅是點綴更是靈魂，喝起來非常暖胃，令人想念。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DhaVTykS30m/"
+    ],
+    "id": "67239e84327446bdb5122fd3cdf0f89b",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "item_name": "荒木商店 生魚片與海產",
+    "category": "餐廳美食",
+    "buy_location": "函館市",
+    "reason": "位於函館朝市內，提供現切生魚片與新鮮帝王蟹等海產，是體驗函館新鮮海鮮的好去處。",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "source_links": [
+      "https://www.instagram.com/reel/DaK_fCszXYg/"
+    ],
+    "id": "1e0bc8ecc6844e28a9c05f921ef276d3",
+    "mention_count": 1,
+    "platforms": [
+      "Instagram"
     ]
   }
 ]
